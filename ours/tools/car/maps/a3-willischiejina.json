@@ -1,0 +1,12 @@
+{
+ "_source": "Audi A3 2021 trim by WillisChiejina, https://sketchfab.com/3d-models/audi-a3-2021-trim-bb52322182cb47848a6b6ffd7b03bf87 (CC BY 4.0)",
+ "codes": {
+  "car_paint": 0, "gloss_dark_trim": 3, "matte_dark_trim": 3, "gloss_chrome_trim": 5, "matte_metalic_trim": 17,
+  "dark": 18, "dull_dark_trim": 18, "wind_screen": 1, "wind_screen_tint": 1,
+  "led_lights": 10, "front_light_cover": 10, "inner_light_covers": 10,
+  "led_lights_back": 7, "back_light_cover": 7, "mirror": 5
+ },
+ "wheel": {"audi_a3_rim": 4, "caliper": 17, "tyre": 6, "wheel": 6, "audi_emblem": 4},
+ "drop": ["plate"],
+ "default": 18
+}

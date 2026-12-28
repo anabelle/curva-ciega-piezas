@@ -1,0 +1,46 @@
+{
+ "_source": "Cadillac series 62 1960 by JalenJacobson, https://sketchfab.com/3d-models/cadillac-series-62-1960-b77c787b85d14cb5aa91095ba27eea7f (CC BY 4.0)",
+ "codes": {
+  "phong2": 0,
+  "phong4": 0,
+  "phong3": 5,
+  "phong15": 5,
+  "phong11": 10,
+  "phong13": 7,
+  "phong14": 7,
+  "phong5": 1,
+  "phong16": 19,
+  "phong7": 20,
+  "phong17": 3,
+  "phong18": 3,
+  "phong6": 3,
+  "phong10": 18,
+  "phong1": 5,
+  "phong9": 18,
+  "phong8": 4
+ },
+ "wheel": {
+  "phong9": 6,
+  "phong8": 4,
+  "phong3": 4,
+  "phong1": 5
+ },
+ "wheel_parts": [
+  "polySurface59",
+  "polySurface71",
+  "polySurface61",
+  "polySurface95",
+  "polySurface56",
+  "polySurface60",
+  "polySurface64",
+  "polySurface68",
+  "pCylinder4",
+  "pCylinder5"
+ ],
+ "default": 18,
+ "whole": [
+  "phong9",
+  "phong8",
+  "phong1"
+ ]
+}

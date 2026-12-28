@@ -1,0 +1,202 @@
+# Credits
+
+One line for each file of this folder: author, source, licence, changes. A file without a line here is a mistake: `tools/share/check.mjs`, in the game's repository, stops at it.
+The full texts are in `LICENSES/`. The models carry their author and licence inside too (`asset.copyright`).
+
+The heights of the road as far as km 15.1: «Modelo Digital de Terreno de la ciudad de Bogotá, año 2025», Secretaría Distrital de Planeación, IDECA - UAECD, CC BY 4.0. Changes: read every 10 m along the road.
+The heights after it, and the older ones, were produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.
+The organisations in charge of the Copernicus programme by law or by delegation do not incur any liability for any use of the Copernicus WorldDEM-30.
+
+## Every file
+
+### The road
+
+- `road/line.geojson`: Bogotá - Choachí, centre line. © OpenStreetMap contributors, ODbL 1.0; Modelo Digital de Terreno de la ciudad de Bogotá, año 2025, Secretaría Distrital de Planeación, IDECA - UAECD, CC BY 4.0; produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved. Licence: ODbL 1.0; the heights as far as km 15.1: CC BY 4.0. Changes: ways joined, smoothed and drawn every 2 m; heights read from the lidar every 10 m, and past it from Copernicus, smoothed.
+- `road/line.json`: Bogotá - Choachí, centre line, every 2 m. © OpenStreetMap contributors, ODbL 1.0; Modelo Digital de Terreno de la ciudad de Bogotá, año 2025, Secretaría Distrital de Planeación, IDECA - UAECD, CC BY 4.0; produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved. Licence: ODbL 1.0; the heights as far as km 15.1: CC BY 4.0. Changes: ways joined, smoothed and drawn every 2 m; heights read from the lidar every 10 m, and past it from Copernicus, smoothed; the older ones all from Copernicus.
+- `road/widths.json`: Bogotá - Choachí, width between the painted lines, every 20 m. Mapillary contributors (juanmelo, MiguelForero and others), CC BY-SA 4.0. Licence: CC BY-SA 4.0. Changes: measured on the photos.
+- `road/barriers.json`: Bogotá - Choachí, barriers. Mapillary contributors (juanmelo, MiguelForero and others), CC BY-SA 4.0; produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved. Licence: CC BY-SA 4.0. Changes: read off the photos and the fall of the land.
+- `road/signs.json`: Bogotá - Choachí, road signs. Mapillary contributors (juanmelo, MiguelForero and others), CC BY-SA 4.0. Licence: CC BY-SA 4.0. Changes: detections joined, each given its station.
+- `road/poles.json`: Bogotá - Choachí, power poles and street lights. Mapillary contributors (juanmelo, MiguelForero and others), CC BY-SA 4.0. Licence: CC BY-SA 4.0. Changes: detections joined, gaps filled.
+- `road/houses.geojson`: Bogotá - Choachí, buildings beside the road. Overture Maps Foundation, buildings 2026-12-16: © OpenStreetMap contributors, Microsoft, Google Open Buildings, Esri Community Maps, ODbL 1.0. Licence: ODbL 1.0. Changes: each footprint made a rectangle.
+- `road/vegetation.json`: Bogotá - Choachí, height of what grows up to 100 m from the road. Meta and World Resources Institute, CHMv2 global 1 m canopy height map (Brandt et al. 2026, doi:10.5281/zenodo.20628959), CC BY 4.0. Licence: CC BY 4.0. Changes: read every 4 m along the road.
+
+### Models by others
+
+- `models/cars/renault-4.glb`: "Renault 4 GTL" by [maxipub](https://sketchfab.com/maxipub), https://sketchfab.com/3d-models/renault-4-gtl-871e25e8eca141a9a33d51f26453b19a. CC BY 4.0. Changes: its materials turned into named finishes, without its textures; fewer triangles (gltf-transform); scaled to 3.66 m; wheels made parts of their own; badges removed.
+- `models/cars/renault-4-light.glb`: "Renault 4 GTL" by [maxipub](https://sketchfab.com/maxipub), https://sketchfab.com/3d-models/renault-4-gtl-871e25e8eca141a9a33d51f26453b19a. CC BY 4.0. Changes: its materials turned into named finishes, without its textures; fewer triangles (gltf-transform); scaled to 3.66 m; wheels made parts of their own; badges removed; the light version.
+- `models/cars/renault-9.glb`: "Renault Broadway" by [ardmation](https://sketchfab.com/ardmation), https://sketchfab.com/3d-models/renault-broadway-6cb18fbc481742328e71a59ed5303e62. CC BY 4.0. Changes: its materials turned into named finishes, without its textures; one of the two cars in the file; scaled to 4.06 m; wheels made parts of their own; badges removed.
+- `models/cars/chevrolet-monza.glb`: "Monza SLE 2.0" by [lael.eugenio](https://sketchfab.com/lael.eugenio), https://sketchfab.com/3d-models/monza-sle-20-77d99ee2ecaf46738f79a747f6a68d04. CC BY 4.0. Changes: its materials turned into named finishes, without its textures; fewer triangles; scaled to 4.37 m; wheels made parts of their own; badges removed.
+- `models/cars/chevrolet-monza-light.glb`: "Monza SLE 2.0" by [lael.eugenio](https://sketchfab.com/lael.eugenio), https://sketchfab.com/3d-models/monza-sle-20-77d99ee2ecaf46738f79a747f6a68d04. CC BY 4.0. Changes: its materials turned into named finishes, without its textures; fewer triangles; scaled to 4.37 m; wheels made parts of their own; badges removed; the light version.
+- `models/cars/buseta.glb`: "Colombian Public Transport Transmilenio SITP Bus" by [MatClark740](https://sketchfab.com/MatClark740), https://sketchfab.com/3d-models/colombian-public-transport-transmilenio-sitp-bus-99af515f3e2d4af39e9c558549b98fb3. CC BY 4.0. Changes: its materials turned into named finishes, without its textures; scaled to 8.6 m; wheels made parts of their own.
+- `models/cars/mercedes-sprinter.glb`: "Mercedes Sprinter Passenger" by [kuwalol93](https://sketchfab.com/kuwalol93), https://sketchfab.com/3d-models/mercedes-sprinter-passenger-d3029b62317c4956bd0a28140ffef83d. CC BY 4.0. Changes: its materials turned into named finishes, without its textures; scaled to 5.93 m; wheels made parts of their own.
+- `models/cars/renault-logan.glb`: "Renault Logan 2004" by [goooddenis](https://sketchfab.com/goooddenis), https://sketchfab.com/3d-models/renault-logan-2004-e4f9463f6e004b90bb977d12f6375b9c. CC BY 4.0. Changes: its materials turned into named finishes, without its textures; scaled to 4.29 m; wheels made parts of their own; badges removed.
+- `models/cars/renault-duster.glb`: "2011 Dacia (Renault) Duster" by [razor24](https://sketchfab.com/razor24), https://sketchfab.com/3d-models/2011-dacia-renault-duster-30bc2e09de66426bb67be72c95fa2476. CC BY 4.0. Changes: its materials turned into named finishes, without its textures; scaled to 4.315 m; wheels made parts of their own; badges removed.
+- `models/cars/volkswagen-escarabajo.glb`: "Fusca" by [joaomoyses](https://sketchfab.com/joaomoyses), https://sketchfab.com/3d-models/fusca-0bf5a09fd6124ec4beb39830839b2c63. CC BY 4.0. Changes: its materials turned into named finishes, without its textures; fewer triangles; scaled to 4.07 m; wheels made parts of their own.
+- `models/cars/volkswagen-escarabajo-light.glb`: "Fusca" by [joaomoyses](https://sketchfab.com/joaomoyses), https://sketchfab.com/3d-models/fusca-0bf5a09fd6124ec4beb39830839b2c63. CC BY 4.0. Changes: its materials turned into named finishes, without its textures; fewer triangles; scaled to 4.07 m; wheels made parts of their own; the light version.
+- `models/cars/bmw-330i.glb`: "BMW E46 MSport" by [ngon_3d (Ricy)](https://sketchfab.com/ngon_3d), https://sketchfab.com/3d-models/614c2f1660474178a1d4717b7492d1c7. CC BY 4.0. Changes: its materials turned into named finishes, without its textures; scaled to 4.471 m; wheels made parts of their own.
+- `models/cars/mini-cooper-s.glb`: "Mini Cooper S" by [cenobyte](https://sketchfab.com/cenobyte), https://sketchfab.com/3d-models/b262744901a04cda823f17289d1a4847. CC BY 4.0. Changes: its materials turned into named finishes, without its textures; scaled to 3.714 m; wheels made parts of their own.
+- `models/cars/hyundai-tucson.glb`: "2015 Hyundai Tucson" by [razor24](https://sketchfab.com/razor24), https://sketchfab.com/3d-models/7674a3bd168a451daf73fc0a33d39589. CC BY 4.0. Changes: its materials turned into named finishes, without its textures; scaled to 4.475 m; wheels made parts of their own; badges removed.
+- `models/cars/fiat-147.glb`: "Fiat_147" by [Lael Eugenio](https://sketchfab.com/lael.eugenio), https://sketchfab.com/3d-models/6c643d284d144dcb8db46ab11285ec0b. CC BY 4.0. Changes: its materials turned into named finishes, without its textures; scaled to 3.63 m; wheels made parts of their own.
+- `models/cars/volkswagen-golf.glb`: "Volkswagen Golf II" by [ardmation](https://sketchfab.com/ardmation), https://sketchfab.com/3d-models/volkswagen-golf-ii-740500f10bc94e7a91c2290e445fcb39. CC BY 4.0. Changes: its materials turned into named finishes, without its textures; scaled to 3.985 m; wheels made parts of their own.
+- `models/cars/audi-a3.glb`: "Audi A3 2021 trim" by [WillisChiejina](https://sketchfab.com/WillisChiejina), https://sketchfab.com/3d-models/audi-a3-2021-trim-bb52322182cb47848a6b6ffd7b03bf87. CC BY 4.0. Changes: its materials turned into named finishes, without its textures; fewer triangles, number plate left out; scaled to 4.495 m; wheels made parts of their own; badges removed.
+- `models/cars/audi-a3-light.glb`: "Audi A3 2021 trim" by [WillisChiejina](https://sketchfab.com/WillisChiejina), https://sketchfab.com/3d-models/audi-a3-2021-trim-bb52322182cb47848a6b6ffd7b03bf87. CC BY 4.0. Changes: its materials turned into named finishes, without its textures; fewer triangles, number plate left out; scaled to 4.495 m; wheels made parts of their own; badges removed; the light version.
+- `models/cars/subaru-impreza.glb`: "2006 Subaru Impreza WRX STI" by [iammoney45](https://sketchfab.com/iammoney45), https://sketchfab.com/3d-models/d2a7a11fec074476a797fec81ac4b0e8. CC BY 4.0. Changes: its materials turned into named finishes, without its textures; tailpipe raised; scaled to 4.465 m; wheels made parts of their own.
+- `models/cars/cadillac-62.glb`: "Cadillac series 62 1960" by [JalenJacobson](https://sketchfab.com/JalenJacobson), https://sketchfab.com/3d-models/cadillac-series-62-1960-b77c787b85d14cb5aa91095ba27eea7f. CC BY 4.0. Changes: its materials turned into named finishes, without its textures; fewer triangles; scaled to 5.715 m; wheels made parts of their own; badges removed.
+- `models/cars/mercedes-g500.glb`: "Mercedes Benz G-class W263" by [Lexyc16](https://sketchfab.com/Lexyc16), https://sketchfab.com/3d-models/mercedes-benz-g-class-w263-1a2a52b16cad4e618af347461817895c. CC BY 4.0. Changes: its materials turned into named finishes, without its textures; scaled to 4.662 m; wheels made parts of their own.
+- `models/cars/volvo-ex30.glb`: "Volvo EX30 - Free Low poly" by [LagzDesign](https://sketchfab.com/LagzDesign), https://sketchfab.com/3d-models/volvo-ex30-free-low-poly-5e87758ab84646629ada4f7516f70b95. CC BY 4.0. Changes: its materials turned into named finishes, without its textures; scaled to 4.233 m; wheels made parts of their own.
+- `models/cars/formula.glb`: "( FREE ) Formula One LP-830 SDC" by [Lambo_SC04](https://sketchfab.com/3Duae), https://sketchfab.com/3d-models/free-formula-one-lp-830-sdc-aeebdfa53e294e0390f3c2e8bbfe31b6. CC BY 4.0. Changes: its materials turned into named finishes, without its textures; its textures and every sign on it left out; scaled to 5.2 m; wheels made parts of their own.
+- `models/cars/formula-light.glb`: "( FREE ) Formula One LP-830 SDC" by [Lambo_SC04](https://sketchfab.com/3Duae), https://sketchfab.com/3d-models/free-formula-one-lp-830-sdc-aeebdfa53e294e0390f3c2e8bbfe31b6. CC BY 4.0. Changes: its materials turned into named finishes, without its textures; its textures and every sign on it left out; scaled to 5.2 m; wheels made parts of their own; the light version.
+- `models/things/road-bike.glb`: "Road Bike" by [tanity](https://sketchfab.com/tanity), https://sketchfab.com/3d-models/road-bike-cb03b0657fbc4693b59194124ba713db. CC BY 4.0. Changes: fewer triangles, material colours at the corners; wheels and cranks are parts that turn.
+- `models/things/motorcycle-akt.glb`: "AKT TT DS 200" by [EmanuelRestrepoVelez](https://sketchfab.com/EmanuelRestrepoVelez), https://sketchfab.com/3d-models/e9c1ff9a40494ea59c2263fd3d6ea477. CC BY 4.0. Changes: fewer triangles, luggage taken off, paint is a material of its own; wheels are parts that turn.
+- `models/things/motorcycle-pulsar.glb`: "Pulsar 135 LS" by [EmanuelRestrepoVelez](https://sketchfab.com/EmanuelRestrepoVelez), https://sketchfab.com/3d-models/accbf2048c9344718791588b70d2ebf8. CC BY 4.0. Changes: fewer triangles, paint is a material of its own; wheels are parts that turn.
+- `models/things/rider.glb`: "Low Poly Male Base - Slender" by [mesh-base](https://sketchfab.com/mesh-base), https://sketchfab.com/3d-models/9a6fd72aa31540f2a6a8e8d236778a2f. CC BY 4.0. Changes: its 72 joints merged into 16, fingers curled round a grip. No clothes: the game paints them on.
+- `models/things/rock-1.glb`: "Rock Face 01" by [Dario Barresi (Poly Haven)](https://polyhaven.com), https://polyhaven.com/a/rock_face_01. CC0 1.0. Changes: fewer triangles; only its shape and its light and dark are kept, the colour is ours. A shell, open at the back: sink it into a hillside.
+- `models/things/rock-1-light.glb`: "Rock Face 01" by [Dario Barresi (Poly Haven)](https://polyhaven.com), https://polyhaven.com/a/rock_face_01. CC0 1.0. Changes: fewer triangles; only its shape and its light and dark are kept, the colour is ours; the light version. A shell, open at the back: sink it into a hillside.
+- `models/things/rock-2.glb`: "Rock Face 02" by [Dario Barresi (Poly Haven)](https://polyhaven.com), https://polyhaven.com/a/rock_face_02. CC0 1.0. Changes: fewer triangles; only its shape and its light and dark are kept, the colour is ours. A shell, open at the back: sink it into a hillside.
+- `models/things/rock-2-light.glb`: "Rock Face 02" by [Dario Barresi (Poly Haven)](https://polyhaven.com), https://polyhaven.com/a/rock_face_02. CC0 1.0. Changes: fewer triangles; only its shape and its light and dark are kept, the colour is ours; the light version. A shell, open at the back: sink it into a hillside.
+- `models/people/campesino.glb`: "MakeHuman system assets, MPFB 2" by [MakeHuman community (Data Collection AB, Joel Palmius, Jonas Hauquier)](http://www.makehumancommunity.org), https://github.com/makehumancommunity/mpfb2. CC0 1.0. Changes: body mixed and posed, clothes cut and draped, painted and baked by us; 23 bones.
+- `models/people/senora.glb`: "MakeHuman system assets, MPFB 2" by [MakeHuman community (Data Collection AB, Joel Palmius, Jonas Hauquier)](http://www.makehumancommunity.org), https://github.com/makehumancommunity/mpfb2. CC0 1.0. Changes: body mixed and posed, clothes cut and draped, painted and baked by us; 23 bones. Dark spots in the folds of the sleeves and a hole in the back of the cardigan: the game has them too.
+- `models/people/muchacho.glb`: "MakeHuman system assets, MPFB 2" by [MakeHuman community (Data Collection AB, Joel Palmius, Jonas Hauquier)](http://www.makehumancommunity.org), https://github.com/makehumancommunity/mpfb2. CC0 1.0. Changes: body mixed and posed, clothes cut and draped, painted and baked by us; 23 bones. Dark spots in the folds of the sleeves: the game has them too.
+- `models/people/paletero.glb`: "MakeHuman system assets, MPFB 2" by [MakeHuman community (Data Collection AB, Joel Palmius, Jonas Hauquier)](http://www.makehumancommunity.org), https://github.com/makehumancommunity/mpfb2. CC0 1.0. Changes: body mixed and posed, clothes cut and draped, painted and baked by us; 23 bones. Dark spots in the folds of the sleeves: the game has them too.
+- `models/people/policia.glb`: "MakeHuman system assets, MPFB 2" by [MakeHuman community (Data Collection AB, Joel Palmius, Jonas Hauquier)](http://www.makehumancommunity.org), https://github.com/makehumancommunity/mpfb2. CC0 1.0. Changes: body mixed and posed, clothes cut and draped, painted and baked by us; 23 bones.
+- `models/people/conductor.glb`: "MakeHuman system assets, MPFB 2" by [MakeHuman community (Data Collection AB, Joel Palmius, Jonas Hauquier)](http://www.makehumancommunity.org), https://github.com/makehumancommunity/mpfb2. CC0 1.0. Changes: body mixed and posed, clothes cut and draped, painted and baked by us; 23 bones. Dark spots in the folds of the sleeves: the game has them too.
+- `models/people/vendedora.glb`: "MakeHuman system assets, MPFB 2" by [MakeHuman community (Data Collection AB, Joel Palmius, Jonas Hauquier)](http://www.makehumancommunity.org), https://github.com/makehumancommunity/mpfb2. CC0 1.0. Changes: body mixed and posed, clothes cut and draped, painted and baked by us; 23 bones.
+- `models/people/ciclista.glb`: "MakeHuman system assets, MPFB 2" by [MakeHuman community (Data Collection AB, Joel Palmius, Jonas Hauquier)](http://www.makehumancommunity.org), https://github.com/makehumancommunity/mpfb2. CC0 1.0. Changes: body mixed and posed, clothes cut and draped, painted and baked by us; 23 bones.
+- `models/people/ciclista-mujer.glb`: "MakeHuman system assets, MPFB 2" by [MakeHuman community (Data Collection AB, Joel Palmius, Jonas Hauquier)](http://www.makehumancommunity.org), https://github.com/makehumancommunity/mpfb2. CC0 1.0. Changes: body mixed and posed, clothes cut and draped, painted and baked by us; 23 bones.
+- `models/people/mensajero.glb`: "MakeHuman system assets, MPFB 2" by [MakeHuman community (Data Collection AB, Joel Palmius, Jonas Hauquier)](http://www.makehumancommunity.org), https://github.com/makehumancommunity/mpfb2. CC0 1.0. Changes: body mixed and posed, clothes cut and draped, painted and baked by us; 23 bones.
+- `models/people/finquero.glb`: "MakeHuman system assets, MPFB 2" by [MakeHuman community (Data Collection AB, Joel Palmius, Jonas Hauquier)](http://www.makehumancommunity.org), https://github.com/makehumancommunity/mpfb2. CC0 1.0. Changes: body mixed and posed, clothes cut and draped, painted and baked by us; 23 bones.
+
+### Pictures of them
+
+Each picture has the licence of the model it shows, and the same author.
+
+- `pictures/renault-4.jpg`: picture of "Renault 4 GTL" by maxipub. CC BY 4.0. Taken by us.
+- `pictures/renault-9.jpg`: picture of "Renault Broadway" by ardmation. CC BY 4.0. Taken by us.
+- `pictures/chevrolet-monza.jpg`: picture of "Monza SLE 2.0" by lael.eugenio. CC BY 4.0. Taken by us.
+- `pictures/buseta.jpg`: picture of "Colombian Public Transport Transmilenio SITP Bus" by MatClark740. CC BY 4.0. Taken by us.
+- `pictures/mercedes-sprinter.jpg`: picture of "Mercedes Sprinter Passenger" by kuwalol93. CC BY 4.0. Taken by us.
+- `pictures/renault-logan.jpg`: picture of "Renault Logan 2004" by goooddenis. CC BY 4.0. Taken by us.
+- `pictures/renault-duster.jpg`: picture of "2011 Dacia (Renault) Duster" by razor24. CC BY 4.0. Taken by us.
+- `pictures/volkswagen-escarabajo.jpg`: picture of "Fusca" by joaomoyses. CC BY 4.0. Taken by us.
+- `pictures/bmw-330i.jpg`: picture of "BMW E46 MSport" by ngon_3d (Ricy). CC BY 4.0. Taken by us.
+- `pictures/mini-cooper-s.jpg`: picture of "Mini Cooper S" by cenobyte. CC BY 4.0. Taken by us.
+- `pictures/hyundai-tucson.jpg`: picture of "2015 Hyundai Tucson" by razor24. CC BY 4.0. Taken by us.
+- `pictures/fiat-147.jpg`: picture of "Fiat_147" by Lael Eugenio. CC BY 4.0. Taken by us.
+- `pictures/volkswagen-golf.jpg`: picture of "Volkswagen Golf II" by ardmation. CC BY 4.0. Taken by us.
+- `pictures/audi-a3.jpg`: picture of "Audi A3 2021 trim" by WillisChiejina. CC BY 4.0. Taken by us.
+- `pictures/subaru-impreza.jpg`: picture of "2006 Subaru Impreza WRX STI" by iammoney45. CC BY 4.0. Taken by us.
+- `pictures/cadillac-62.jpg`: picture of "Cadillac series 62 1960" by JalenJacobson. CC BY 4.0. Taken by us.
+- `pictures/mercedes-g500.jpg`: picture of "Mercedes Benz G-class W263" by Lexyc16. CC BY 4.0. Taken by us.
+- `pictures/volvo-ex30.jpg`: picture of "Volvo EX30 - Free Low poly" by LagzDesign. CC BY 4.0. Taken by us.
+- `pictures/formula.jpg`: picture of "( FREE ) Formula One LP-830 SDC" by Lambo_SC04. CC BY 4.0. Taken by us.
+- `pictures/road-bike.jpg`: picture of "Road Bike" by tanity. CC BY 4.0. Taken by us.
+- `pictures/motorcycle-akt.jpg`: picture of "AKT TT DS 200" by EmanuelRestrepoVelez. CC BY 4.0. Taken by us.
+- `pictures/motorcycle-pulsar.jpg`: picture of "Pulsar 135 LS" by EmanuelRestrepoVelez. CC BY 4.0. Taken by us.
+- `pictures/rider.jpg`: picture of "Low Poly Male Base - Slender" by mesh-base. CC BY 4.0. Taken by us.
+- `pictures/rock-1.jpg`: picture of "Rock Face 01" by Dario Barresi (Poly Haven). CC0 1.0. Taken by us.
+- `pictures/rock-2.jpg`: picture of "Rock Face 02" by Dario Barresi (Poly Haven). CC0 1.0. Taken by us.
+- `pictures/campesino.jpg`: picture of "MakeHuman system assets, MPFB 2" by MakeHuman community (Data Collection AB, Joel Palmius, Jonas Hauquier). CC0 1.0. Taken by us.
+- `pictures/senora.jpg`: picture of "MakeHuman system assets, MPFB 2" by MakeHuman community (Data Collection AB, Joel Palmius, Jonas Hauquier). CC0 1.0. Taken by us.
+- `pictures/muchacho.jpg`: picture of "MakeHuman system assets, MPFB 2" by MakeHuman community (Data Collection AB, Joel Palmius, Jonas Hauquier). CC0 1.0. Taken by us.
+- `pictures/paletero.jpg`: picture of "MakeHuman system assets, MPFB 2" by MakeHuman community (Data Collection AB, Joel Palmius, Jonas Hauquier). CC0 1.0. Taken by us.
+- `pictures/policia.jpg`: picture of "MakeHuman system assets, MPFB 2" by MakeHuman community (Data Collection AB, Joel Palmius, Jonas Hauquier). CC0 1.0. Taken by us.
+- `pictures/conductor.jpg`: picture of "MakeHuman system assets, MPFB 2" by MakeHuman community (Data Collection AB, Joel Palmius, Jonas Hauquier). CC0 1.0. Taken by us.
+- `pictures/vendedora.jpg`: picture of "MakeHuman system assets, MPFB 2" by MakeHuman community (Data Collection AB, Joel Palmius, Jonas Hauquier). CC0 1.0. Taken by us.
+- `pictures/ciclista.jpg`: picture of "MakeHuman system assets, MPFB 2" by MakeHuman community (Data Collection AB, Joel Palmius, Jonas Hauquier). CC0 1.0. Taken by us.
+- `pictures/ciclista-mujer.jpg`: picture of "MakeHuman system assets, MPFB 2" by MakeHuman community (Data Collection AB, Joel Palmius, Jonas Hauquier). CC0 1.0. Taken by us.
+- `pictures/mensajero.jpg`: picture of "MakeHuman system assets, MPFB 2" by MakeHuman community (Data Collection AB, Joel Palmius, Jonas Hauquier). CC0 1.0. Taken by us.
+- `pictures/finquero.jpg`: picture of "MakeHuman system assets, MPFB 2" by MakeHuman community (Data Collection AB, Joel Palmius, Jonas Hauquier). CC0 1.0. Taken by us.
+- `pictures/road.jpg`: picture of the road, © OpenStreetMap contributors. ODbL 1.0. Drawn by the page.
+- `pictures/road-near.jpg`: the same, nearer, with houses (Overture Maps). ODbL 1.0. Drawn by the page.
+- `pictures/road-heights.jpg`: its heights: IDECA - UAECD, CC BY 4.0, and Copernicus DEM. Drawn by the page.
+
+### Code and texts by others
+
+- `page/three/three.module.min.js`: three.js r180 by the three.js authors, https://threejs.org. MIT. No changes.
+- `page/three/three.core.min.js`: three.js r180 by the three.js authors, https://threejs.org. MIT. No changes.
+- `page/three/addons/loaders/GLTFLoader.js`: three.js r180 by the three.js authors, https://threejs.org. MIT. No changes.
+- `page/three/addons/utils/BufferGeometryUtils.js`: three.js r180 by the three.js authors, https://threejs.org. MIT. No changes.
+- `page/three/addons/environments/RoomEnvironment.js`: three.js r180 by the three.js authors, https://threejs.org. MIT. No changes.
+- `LICENSES/ODbL-1.0.txt`: the licence itself, from Open Data Commons. CC BY 4.0, as its authors give it. No changes.
+- `LICENSES/CC-BY-4.0.txt`: the licence itself, from Creative Commons. CC0 1.0. No changes.
+- `LICENSES/CC-BY-SA-4.0.txt`: the licence itself, from Creative Commons. CC0 1.0. No changes.
+- `LICENSES/CC0-1.0.txt`: the dedication itself, from Creative Commons. CC0 1.0. No changes.
+- `LICENSES/MIT-three.js.txt`: the notice of three.js. MIT. No changes.
+- `LICENSES/MIT-Curva-Ciega.txt`: the notice of our own code. MIT. No changes.
+- `LICENSES/Copernicus-DEM-GLO-30.txt`: the licence itself, by the European Commission and ESA. Copernicus DEM. No changes.
+
+### Ours
+
+By the authors of Curva Ciega. Free to use, change and sell, with credit: [LICENSE.md](LICENSE.md). Art and texts CC BY 4.0, code MIT (LICENSES/MIT-Curva-Ciega.txt).
+
+
+
+- `ours/tools/route/build_choachi.py`: tool, see `ours/tools/README.md`. MIT.
+- `ours/tools/route/profile.py`: tool, see `ours/tools/README.md`. MIT.
+- `ours/tools/route/overture_buildings.py`: tool, see `ours/tools/README.md`. MIT.
+- `ours/tools/route/buildings.py`: tool, see `ours/tools/README.md`. MIT.
+- `ours/tools/car/glb_mat_to_car.py`: tool, see `ours/tools/README.md`. MIT.
+- `ours/tools/car/inspect_glb.py`: tool, see `ours/tools/README.md`. MIT.
+- `ours/tools/car/materials.py`: tool, see `ours/tools/README.md`. MIT.
+- `ours/tools/car/layout.py`: tool, see `ours/tools/README.md`. MIT.
+- `ours/tools/car/components.py`: tool, see `ours/tools/README.md`. MIT.
+- `ours/tools/car/dump_textures.py`: tool, see `ours/tools/README.md`. MIT.
+- `ours/tools/car/where.py`: tool, see `ours/tools/README.md`. MIT.
+- `ours/tools/car/read_car.py`: tool, see `ours/tools/README.md`. MIT.
+- `ours/tools/cabin/r4.py`: tool, see `ours/tools/README.md`. MIT.
+- `ours/tools/cabin/beetle.py`: tool, see `ours/tools/README.md`. MIT.
+- `ours/tools/cabin/formula.py`: tool, see `ours/tools/README.md`. MIT.
+- `ours/tools/cabin/mesh.py`: tool, see `ours/tools/README.md`. MIT.
+- `ours/tools/cabin/sculpt.py`: tool, see `ours/tools/README.md`. MIT.
+- `ours/tools/cabin/transport.py`: tool, see `ours/tools/README.md`. MIT.
+- `ours/tools/cabin/skins.py`: tool, see `ours/tools/README.md`. MIT.
+- `ours/tools/props/build_moto.py`: tool, see `ours/tools/README.md`. MIT.
+- `ours/tools/props/glb_to_prop.py`: tool, see `ours/tools/README.md`. MIT.
+- `ours/tools/props/tag_wheels.py`: tool, see `ours/tools/README.md`. MIT.
+- `ours/tools/people/assemble.py`: tool, see `ours/tools/README.md`. MIT.
+- `ours/tools/people/blend.py`: tool, see `ours/tools/README.md`. MIT.
+- `ours/tools/people/campesino.py`: tool, see `ours/tools/README.md`. MIT.
+- `ours/tools/people/cast.py`: tool, see `ours/tools/README.md`. MIT.
+- `ours/tools/people/cloth.py`: tool, see `ours/tools/README.md`. MIT.
+- `ours/tools/people/finish.py`: tool, see `ours/tools/README.md`. MIT.
+- `ours/tools/people/garments.py`: tool, see `ours/tools/README.md`. MIT.
+- `ours/tools/people/human.py`: tool, see `ours/tools/README.md`. MIT.
+- `ours/tools/people/pack.py`: tool, see `ours/tools/README.md`. MIT.
+- `ours/tools/people/paint.py`: tool, see `ours/tools/README.md`. MIT.
+- `ours/tools/people/person.py`: tool, see `ours/tools/README.md`. MIT.
+- `ours/tools/people/pose.py`: tool, see `ours/tools/README.md`. MIT.
+- `ours/tools/share/car_to_glb.py`: tool, see `ours/tools/README.md`. MIT.
+- `ours/tools/share/unbadge.py`: tool, see `ours/tools/README.md`. MIT.
+- `ours/tools/share/things_to_glb.py`: tool, see `ours/tools/README.md`. MIT.
+- `ours/tools/share/glb.py`: tool, see `ours/tools/README.md`. MIT.
+- `ours/tools/share/lidar_heights.py`: tool, see `ours/tools/README.md`. MIT.
+- `ours/tools/share/crs.mjs`: tool, see `ours/tools/README.md`. MIT.
+- `ours/tools/car/maps/a3-willischiejina.json`: which finish each material of that car gets. MIT.
+- `ours/tools/car/maps/bus-matclark.json`: which finish each material of that car gets. MIT.
+- `ours/tools/car/maps/caddy62-jalenjacobson.json`: which finish each material of that car gets. MIT.
+- `ours/tools/car/maps/duster-razor24.json`: which finish each material of that car gets. MIT.
+- `ours/tools/car/maps/e46-ricy.json`: which finish each material of that car gets. MIT.
+- `ours/tools/car/maps/ex30-lagzdesign.json`: which finish each material of that car gets. MIT.
+- `ours/tools/car/maps/f147-lael.json`: which finish each material of that car gets. MIT.
+- `ours/tools/car/maps/formula-lamboSC04.json`: which finish each material of that car gets. MIT.
+- `ours/tools/car/maps/fusca-joaomoyses.json`: which finish each material of that car gets. MIT.
+- `ours/tools/car/maps/gclass-lexyc16.json`: which finish each material of that car gets. MIT.
+- `ours/tools/car/maps/golf2-ardmation.json`: which finish each material of that car gets. MIT.
+- `ours/tools/car/maps/logan-goooddenis.json`: which finish each material of that car gets. MIT.
+- `ours/tools/car/maps/mini-cenobyte.json`: which finish each material of that car gets. MIT.
+- `ours/tools/car/maps/monza-lael.json`: which finish each material of that car gets. MIT.
+- `ours/tools/car/maps/r4-maxipub.json`: which finish each material of that car gets. MIT.
+- `ours/tools/car/maps/r9-ardmation.json`: which finish each material of that car gets. MIT.
+- `ours/tools/car/maps/sprinter-kuwalol.json`: which finish each material of that car gets. MIT.
+- `ours/tools/car/maps/sti-iammoney45.json`: which finish each material of that car gets. MIT.
+- `ours/tools/car/maps/tucson-razor24.json`: which finish each material of that car gets. MIT.
+- `ours/tools/README.md`: what each tool does. CC BY 4.0.
+- `index.html`: the page that shows the folder. MIT.
+- `page/main.js`: the page that shows the folder. MIT.
+- `page/road.js`: the page that shows the folder. MIT.
+- `page/scene.js`: the page that shows the folder. MIT.
+- `page/style.css`: the page that shows the folder. MIT.
+- `page/list.json`: names, authors and licences of the models, for the page. MIT.
+- `README.md`: text. CC BY 4.0.
+- `CREDITS.md`: text. CC BY 4.0.
+- `LICENSE.md`: text. CC BY 4.0.

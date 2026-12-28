@@ -1,0 +1,23 @@
+{
+ "_source": "Fusca by joaomoyses, https://sketchfab.com/3d-models/fusca-0bf5a09fd6124ec4beb39830839b2c63 (CC BY 4.0)",
+ "nose": "+z",
+ "codes": {
+  "blinn1": 0,
+  "blinn2": 5,
+  "blinn5": 1,
+  "blinn6": 10,
+  "blinn7": 13,
+  "blinn9": 7
+ },
+ "wheel": {
+  "blinn3": 6,
+  "blinn4": 4
+ },
+ "default": 18,
+ "wheel_max_y": 0.3,
+ "wheel_material_above": 19,
+ "nodes": {
+  "polySurface18_blinn2_0": 1,
+  "polySurface30_blinn2_0": 1
+ }
+}

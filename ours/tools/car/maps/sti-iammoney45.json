@@ -1,0 +1,27 @@
+{
+ "_source": "2006 Subaru Impreza WRX STI by iammoney45, https://sketchfab.com/3d-models/d2a7a11fec074476a797fec81ac4b0e8 (CC BY 4.0)",
+ "codes": {
+  "CarPaint": 0,
+  "Glass": 1,
+  "BlackGlass": 18,
+  "Plastic": 3,
+  "Rubber": 3,
+  "UnderCar": 18,
+  "Headlight": 10,
+  "HeadlightInside": 10,
+  "TurnSignal": 13,
+  "Taillight": 7,
+  "BrushedMetal": 5,
+  "Mirror": 5
+ },
+ "wheel": {
+  "Gold": 4,
+  "Tire": 6
+ },
+ "default": 3,
+ "normals": "source",
+ "nose": "+z",
+ "rear": {
+  "10": 5
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "_source": "Volvo EX30 - Free Low poly by LagzDesign, https://sketchfab.com/3d-models/volvo-ex30-free-low-poly-5e87758ab84646629ada4f7516f70b95 (CC BY 4.0)",
+ "codes": {
+  "Main_color": 0,
+  "Glossy_plastic": 3,
+  "Plastic": 3,
+  "Dark": 18,
+  "Glass": 1,
+  "Headlights2": 10,
+  "Headlights": 10,
+  "Backlights": 7,
+  "Turnsignal": 13,
+  "Mirror": 5,
+  "reverselights": 5,
+  "reflectors": 7
+ },
+ "wheel": {
+  "rimmain.001": 17,
+  "rimdark.001": 18,
+  "rimsecondary.001": 4,
+  "tire.001": 6
+ },
+ "default": 18
+}

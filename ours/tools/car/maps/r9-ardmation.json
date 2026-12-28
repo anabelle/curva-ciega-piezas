@@ -1,0 +1,30 @@
+{
+ "_source": "Renault Broadway by ardmation, https://sketchfab.com/3d-models/renault-broadway-6cb18fbc481742328e71a59ed5303e62 (CC BY 4.0)",
+ "pick": {
+  "k": 2,
+  "i": 0
+ },
+ "codes": {
+  "CAR_PAINT_BLUE": 0,
+  "CAR_PAINT_GREEN": 0,
+  "Plastic": 3,
+  "Interior": 19,
+  "Seats": 18,
+  "Metal": 5,
+  "Lights": 10,
+  "Plate": 21,
+  "Window": 1,
+  "Mirror": 5
+ },
+ "wheel": {
+  "Tire": 6,
+  "Tire.001": 6,
+  "Tire.003": 6,
+  "Hoodcap": 4,
+  "Hoodcap.001": 15
+ },
+ "default": 18,
+ "rear": {
+  "10": 7
+ }
+}

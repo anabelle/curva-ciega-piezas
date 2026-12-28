@@ -1,0 +1,10 @@
+{
+ "_source": "Mercedes-Benz G-Class (W463) by Lexyc16, https://sketchfab.com/3d-models/mercedes-benz-g-class-w263-1a2a52b16cad4e618af347461817895c (CC BY 4.0)",
+ "nose": "+z",
+ "codes": {
+  "Material.001": 0, "Material.002": 5, "Material.003": 3, "Material.004": 1, "Material.005": 10,
+  "Material.009": 18, "Material.012": 7, "Material.013": 7, "Material.014": 5, "Material.015": 3
+ },
+ "wheel": {"Material.006": 4, "Material.007": 6, "Material.008": 5},
+ "default": 18
+}

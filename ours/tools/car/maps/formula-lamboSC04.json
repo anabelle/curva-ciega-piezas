@@ -1,0 +1,7 @@
+{
+ "_source": "( FREE ) Formula One LP-830 SDC by Lambo_SC04, https://sketchfab.com/3d-models/free-formula-one-lp-830-sdc-aeebdfa53e294e0390f3c2e8bbfe31b6 (CC BY 4.0). Its textures, and with them every sign on it, are not used.",
+ "nose": "+z",
+ "codes": {"Material.001": 0, "Material.012": 0, "Material.002": 3, "Material.003": 17, "Material.010": 18, "Material": 7, "Material.011": 5},
+ "wheel": {"Material.009": 6, "Material.008": 6, "Material.007": 4, "Material.004": 4, "Material.005": 17, "Material.006": 4},
+ "default": 18
+}

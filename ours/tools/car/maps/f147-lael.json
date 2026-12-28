@@ -1,0 +1,39 @@
+{
+ "_source": "Fiat 147 by Lael Eugenio, https://sketchfab.com/3d-models/6c643d284d144dcb8db46ab11285ec0b (CC BY 4.0)",
+ "nose": "-z",
+ "codes": {
+  "Body": 0,
+  "Black": 3,
+  "Masck": 3,
+  "Glass": 1,
+  "Silver": 5,
+  "int_teto": 20,
+  "green": 3,
+  "orange": 13,
+  "white": 10,
+  "material": 7,
+  "material_0": 3,
+  "borda": 3,
+  "tyres": 6
+ },
+ "wheel": {
+  "tyres": 6,
+  "Silver": 4
+ },
+ "wheel_parts": [
+  "Cilindro.006_29",
+  "Cilindro.002_9"
+ ],
+ "rear": {
+  "10": 5
+ },
+ "default": 3,
+ "normals": "source",
+ "whole": [
+  "Body",
+  "Glass",
+  "material",
+  "white",
+  "orange"
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "_source": "Monza SLE 2.0 by lael.eugenio, https://sketchfab.com/3d-models/monza-sle-20-77d99ee2ecaf46738f79a747f6a68d04 (CC BY 4.0)",
+ "drop": [
+  "Materiais.001",
+  "Materiais.002"
+ ],
+ "codes": {
+  "base": 0,
+  "black_claro": 3,
+  "metal": 5,
+  "Materiais": 7,
+  "black_total": 19,
+  "vidros": 1,
+  "orange": 13,
+  "farol": 10
+ },
+ "wheel": {
+  "borrachas": 6
+ },
+ "default": 18,
+ "wheel_max_y": 0.42,
+ "mirror": [
+  "Plano.004_1",
+  "Plano.004_2"
+ ]
+}

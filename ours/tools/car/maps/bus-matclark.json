@@ -1,0 +1,11 @@
+{
+ "_source": "Colombian Public Transport Transmilenio SITP Bus by MatClark740, https://sketchfab.com/3d-models/colombian-public-transport-transmilenio-sitp-bus-99af515f3e2d4af39e9c558549b98fb3 (CC BY 4.0)",
+ "nose": "+z",
+ "codes": {"Bus_Color_Completo": 0, "Puertas": 0, "Rojo_4_.001": 0, "Rojo_3": 0, "Rojo_2": 0, "Rojo__1": 0,
+           "Ventana_Lados_.001": 1, "Ventanas_Material": 1, "Material.007": 1, "Material": 1, "Material.001": 1,
+           "Luces_Blancas": 10, "Luces_2": 10, "Luces_2_20": 10, "Luces_Rojas": 7, "Luces_Amarillas": 13,
+           "Luces_Parachoques": 13, "Placas": 21, "Amarillo_y_Logotipos": 11, "Letrero_Paradas": 19,
+           "Marca_Sitp": 5, "Sitp_Transmilenio_Gris": 18, "Numero_Serie": 19, "Tablero__Atras": 19},
+ "wheel": {"Material.004": 6, "Material.006": 6, "Material.005": 4, "Material.003": 19, "Material.002": 19, "Ruedas_.001": 17},
+ "default": 18
+}

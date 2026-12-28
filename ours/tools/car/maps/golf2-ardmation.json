@@ -1,0 +1,21 @@
+{
+ "_source": "Volkswagen Golf II by ardmation, https://sketchfab.com/3d-models/volkswagen-golf-ii-740500f10bc94e7a91c2290e445fcb39 (CC BY 4.0)",
+ "codes": {
+  "paint": 0,
+  "plastic": 3,
+  "interior": 19,
+  "seats": 18,
+  "metal": 5,
+  "lights": 10,
+  "window": 1,
+  "mirror": 5
+ },
+ "wheel": {
+  "tire": 6,
+  "hoodcap": 4
+ },
+ "default": 18,
+ "rear": {
+  "10": 7
+ }
+}

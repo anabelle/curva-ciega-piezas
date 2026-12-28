@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Curva Ciega: parts to share</title>
+<script>if(/^es\b/i.test(navigator.language)){document.documentElement.lang='es';document.title='Curva Ciega: piezas para compartir'}</script>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="page/style.css">
+<script type="importmap">{"imports":{"three":"./page/three/three.module.min.js","three/addons/":"./page/three/addons/"}}</script>
+</head>
+<body>
+<header>
+  <h1><span lang="es">Piezas para compartir</span><span lang="en">Parts to share</span></h1>
+  <p><span lang="es">La carretera de Bogotá a Choachí como datos, y los modelos del juego Curva Ciega, cada uno con su autor y su licencia.</span><span lang="en">The road from Bogotá to Choachí as data, and the models of the game Curva Ciega, each with its author and its licence.</span></p>
+  <nav><a href="#road"><span lang="es">Carretera</span><span lang="en">Road</span></a> <a href="#cars"><span lang="es">Carros</span><span lang="en">Cars</span></a> <a href="#things"><span lang="es">Cosas</span><span lang="en">Things</span></a> <a href="#people"><span lang="es">Gente</span><span lang="en">People</span></a> <button id="language" type="button">Español</button></nav>
+</header>
+<main>
+  <section id="road">
+    <h2><span lang="es">La carretera desde arriba</span><span lang="en">The road from above</span></h2>
+    <p><span lang="es">Alturas: hasta el km 15,1, del lidar de la ciudad. Después, de satélite, sin revisar. La vieja, con la que se hizo el juego, va en otra columna.</span><span lang="en">Heights: as far as km 15.1, from the city's lidar. After it, from satellite, not checked. The older one, which the game was made with, is in another column.</span></p>
+    <div id="map"><canvas></canvas><output></output></div>
+    <p class="keys"><span class="key"><i style="--c:#0b6e99"></i><span lang="es">altura del lidar</span><span lang="en">height from the lidar</span></span> <span class="key"><i style="--c:#d97706"></i><span lang="es">de satélite, sin revisar</span><span lang="en">from satellite, not checked</span></span>
+      <label><input type="checkbox" data-layer="houses" checked> <span lang="es">casas</span><span lang="en">houses</span></label>
+      <label><input type="checkbox" data-layer="barriers" checked> <span lang="es">barandas</span><span lang="en">barriers</span></label>
+      <label><input type="checkbox" data-layer="signs" checked> <span lang="es">señales</span><span lang="en">signs</span></label>
+      <label><input type="checkbox" data-layer="poles" checked> <span lang="es">postes</span><span lang="en">poles</span></label>
+      <label><input type="checkbox" data-layer="vegetation"> <span lang="es">vegetación (10 MB)</span><span lang="en">vegetation (10 MB)</span></label></p>
+    <canvas id="profile"></canvas>
+    <p class="keys"><span class="key"><i style="--c:#0b6e99"></i><span lang="es">lidar de la ciudad</span><span lang="en">the city's lidar</span></span> <span class="key"><i style="--c:#d97706"></i><span lang="es">satélite, sin revisar</span><span lang="en">satellite, not checked</span></span> <span class="key"><i style="--c:#a9b2ba"></i><span lang="es">la vieja, la del juego</span><span lang="en">the older one, the game's</span></span></p>
+    <p class="credit">© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors, ODbL 1.0 · <span lang="es">alturas hasta el km 15,1</span><span lang="en">heights as far as km 15.1</span>: IDECA - UAECD, CC BY 4.0 · <span lang="es">fuentes de cada archivo en</span><span lang="en">sources of each file in</span> <a href="CREDITS.md">CREDITS.md</a></p>
+  </section>
+  <section id="cars"><h2><span lang="es">Carros</span><span lang="en">Cars</span></h2><div class="grid"></div></section>
+  <section id="things"><h2><span lang="es">Cosas</span><span lang="en">Things</span></h2><div class="grid"></div></section>
+  <section id="people"><h2><span lang="es">Gente</span><span lang="en">People</span></h2><div class="grid"></div></section>
+</main>
+<script type="module" src="page/main.js"></script>
+</body>
+</html>

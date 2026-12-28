@@ -1,0 +1,63 @@
+{
+ "_source": "Renault Logan 2004 by goooddenis, https://sketchfab.com/3d-models/renault-logan-2004-e4f9463f6e004b90bb977d12f6375b9c (CC BY 4.0)",
+ "by": "node",
+ "nose": "+z",
+ "tex_dark": {
+  "codes": [
+   0
+  ],
+  "below": 0.2,
+  "to": 3
+ },
+ "codes": {
+  "Kuzov_low": 0,
+  "Dver_1_low": 0,
+  "Dver_2_low": 0,
+  "Kapot_low": 0,
+  "Bagajnik_low": 0,
+  "Kuzov_Bak_low": 0,
+  "Bamper_pered_1_low": 0,
+  "Bamper_pered_3_low": 0,
+  "Bamper_zad_1_low": 0,
+  "Bamper_pered_2_low": 3,
+  "Bamper_pered_4_low": 3,
+  "Bamper_zad_2_low": 3,
+  "Plastic_low": 3,
+  "Glass_low": 1,
+  "Fara_1_low": 1,
+  "Fara_2_low": 10,
+  "Fara_lamp_low": 10,
+  "Protivotumanki_low": 10,
+  "Fonar_low": 7,
+  "Povorotnik_low": 13,
+  "Lable_low": 5,
+  "Bagajnik_zamok_low": 5,
+  "Dvorniki_low": 19,
+  "Antana_low": 19,
+  "Omivatel_low": 19,
+  "Sidenie_1_low": 18,
+  "Sidenie_2_low": 18,
+  "Sidenie_3_low": 18,
+  "Salon_1_low": 18,
+  "Salon_2_low": 19,
+  "Salon_3_low": 18,
+  "Salon_4_low": 19,
+  "Dno_low": 19,
+  "Dno_1_low": 19,
+  "Dno_2_low": 19,
+  "Dno_3_low": 19,
+  "Podkrilok_low": 19,
+  "Vihlop_low": 17,
+  "Bak_low": 19,
+  "Ramka_nomera_low": 19,
+  "Nomer_low": 3,
+  "Dop": 19
+ },
+ "wheel": {
+  "Rezina_low": 6,
+  "Disk_low": 4,
+  "Bolt_low": 17
+ },
+ "default": 18,
+ "normals": "source"
+}

@@ -1,0 +1,78 @@
+{
+ "_source": "Mini Cooper S by cenobyte, https://sketchfab.com/3d-models/b262744901a04cda823f17289d1a4847 (CC BY 4.0)",
+ "nose": "-z",
+ "codes": {
+  "material": 0,
+  "Interior": 18
+ },
+ "wheel": {
+  "Tread": 6,
+  "material_2": 4,
+  "Disk_Brake": 17
+ },
+ "default": 18,
+ "normals": "source",
+ "nodes": {
+  "main_hull": 0,
+  "door001": 0,
+  "door_02": 0,
+  "front_hood": 0,
+  "rear_hood": 0,
+  "front_bumper": 0,
+  "rear_bumper": 0,
+  "spoiler": 0,
+  "Object011": 7,
+  "headlight": 10,
+  "Front_Glass": 1,
+  "Rear_Side_Window": 1,
+  "front_window": 1,
+  "front_window001": 1,
+  "rear_window": 1,
+  "interior": 18
+ },
+ "tex_dark": {
+  "codes": [
+   0
+  ],
+  "below": 0.4,
+  "mean": true,
+  "to": 3,
+  "nodes": {
+   "main_hull": 5.4,
+   "front_bumper": 15,
+   "rear_bumper": 10.2
+  }
+ },
+ "above": [
+  {
+   "name": "material",
+   "y": 26.35,
+   "to": 2,
+   "whole": true
+  }
+ ],
+ "round": [
+  {
+   "nodes": [
+    "main_hull",
+    "front_bumper",
+    "rear_bumper"
+   ],
+   "y": 6.21,
+   "z": -23.48,
+   "r": 9.36,
+   "to": 3
+  },
+  {
+   "nodes": [
+    "main_hull",
+    "front_bumper",
+    "rear_bumper"
+   ],
+   "y": 6.21,
+   "z": 25.84,
+   "r": 8.96,
+   "to": 3
+  }
+ ]
+}
