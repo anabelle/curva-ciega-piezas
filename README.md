@@ -10,7 +10,7 @@ Piezas de un juego de carros por la carretera de Bogotá a Choachí, para quien 
 
 - `road/`: la carretera como datos, en JSON y GeoJSON.
 - `models/`: 36 modelos en GLB, de autores con nombre y licencia abierta.
-- `ours/`: lo que hicimos nosotros: las herramientas con que hicimos todo esto. Úselo como quiera, con el crédito: [LICENSE.md](LICENSE.md).
+- `ours/`: lo que hicimos nosotros: 5 cabinas para ver desde el puesto del conductor, y las herramientas con que hicimos todo esto. Úselo como quiera, con el crédito: [LICENSE.md](LICENSE.md).
 - `index.html`: una página donde se ve todo. Pide un servidor: `python3 -m http.server` en esta carpeta, y abrir `http://localhost:8000`.
 
 ### La carretera
@@ -51,7 +51,7 @@ const wheels=car.children[0].children.filter(o=>o.name.startsWith('wheel'))
 renderer.setAnimationLoop(()=>{car.rotation.y+=.01;for(const w of wheels)w.rotateX(w.name.endsWith('left')?-.05:.05);renderer.render(scene,camera)})
 ```
 
-Metros, y hacia arriba, el frente mirando a +z, el suelo en 0. En los carros cada acabado es un material con nombre (`paint` es la pintura) y cada rueda una pieza que gira en su x (las de la izquierda, al revés: están volteadas). En los animales, patas, cola y cabeza son piezas. La gente tiene 23 huesos.
+Metros, y hacia arriba, el frente mirando a +z, el suelo en 0. En los carros cada acabado es un material con nombre (`paint` es la pintura) y cada rueda una pieza que gira en su x (las de la izquierda, al revés: están volteadas). En los animales, patas, cola y cabeza son piezas. La gente tiene 23 huesos. En las cabinas el timón es una pieza aparte (`steering wheel`) que gira en su z; van en el mismo origen que su carro.
 
 ### Los modelos
 
@@ -106,6 +106,16 @@ Metros, y hacia arriba, el frente mirando a +z, el suelo en 0. En los carros cad
 | <img src="pictures/mensajero.jpg" width="150" alt=""> | Mensajero en moto | [mensajero.glb](models/people/mensajero.glb) | [MakeHuman system assets, MPFB 2](https://github.com/makehumancommunity/mpfb2), MakeHuman community (Data Collection AB, Joel Palmius, Jonas Hauquier), CC0 1.0 |
 | <img src="pictures/finquero.jpg" width="150" alt=""> | Finquero | [finquero.glb](models/people/finquero.glb) | [MakeHuman system assets, MPFB 2](https://github.com/makehumancommunity/mpfb2), MakeHuman community (Data Collection AB, Joel Palmius, Jonas Hauquier), CC0 1.0 |
 
+### Nuestras cabinas
+
+| | | Archivo | De quién |
+|---|---|---|---|
+| <img src="pictures/renault-4-cabin.jpg" width="150" alt=""> | Cabina para el Renault 4 | [renault-4-cabin.glb](ours/cabins/renault-4-cabin.glb) | Nuestro, [CC BY 4.0](LICENSE.md) |
+| <img src="pictures/beetle-cabin.jpg" width="150" alt=""> | Cabina para el Escarabajo | [beetle-cabin.glb](ours/cabins/beetle-cabin.glb) | Nuestro, [CC BY 4.0](LICENSE.md) |
+| <img src="pictures/formula-cabin.jpg" width="150" alt=""> | Cabina para el Fórmula | [formula-cabin.glb](ours/cabins/formula-cabin.glb) | Nuestro, [CC BY 4.0](LICENSE.md) |
+| <img src="pictures/sprinter-cabin.jpg" width="150" alt=""> | Cabina para la Mercedes Sprinter | [sprinter-cabin.glb](ours/cabins/sprinter-cabin.glb) | Nuestro, [CC BY 4.0](LICENSE.md) |
+| <img src="pictures/npr-cabin.jpg" width="150" alt=""> | Cabina para la Isuzu NPR | [npr-cabin.glb](ours/cabins/npr-cabin.glb) | Nuestro, [CC BY 4.0](LICENSE.md) |
+
 ### Marcas de fabricantes
 
 Los nombres de los carros sólo dicen qué carro es. No tenemos relación con ningún fabricante. A estos les quitamos las insignias:
@@ -134,7 +144,7 @@ Parts of a driving game on the road from Bogotá to Choachí, for whoever makes 
 
 - `road/`: the road as data, in JSON and GeoJSON.
 - `models/`: 36 models in GLB, by named authors, under open licences.
-- `ours/`: what we made: the tools all this was made with. Use them as you like, with credit: [LICENSE.md](LICENSE.md).
+- `ours/`: what we made: 5 cabins to be seen from the driver's seat, and the tools all this was made with. Use them as you like, with credit: [LICENSE.md](LICENSE.md).
 - `index.html`: a page that shows everything. It needs a server: `python3 -m http.server` in this folder, then open `http://localhost:8000`.
 
 ### The road
@@ -158,7 +168,7 @@ Each file says in `fields` what every field means, and in `note` how far it can 
 
 ### Loading a model in three.js
 
-The ten lines are [above](#cargar-un-modelo-en-threejs). Metres, y up, the front looking at +z, the ground at 0. In the cars each finish is a material with a name (`paint` is the paint) and each wheel a part that turns about its own x (the left ones the other way: they are turned round). In the animals, legs, tail and head are parts. The people have 23 bones.
+The ten lines are [above](#cargar-un-modelo-en-threejs). Metres, y up, the front looking at +z, the ground at 0. In the cars each finish is a material with a name (`paint` is the paint) and each wheel a part that turns about its own x (the left ones the other way: they are turned round). In the animals, legs, tail and head are parts. The people have 23 bones. In the cabins the steering wheel is a part of its own (`steering wheel`) that turns about its z; they share the origin of their car.
 
 ### The models
 
@@ -212,6 +222,16 @@ The ten lines are [above](#cargar-un-modelo-en-threejs). Metres, y up, the front
 | <img src="pictures/ciclista-mujer.jpg" width="150" alt=""> | Cyclist (woman) | [ciclista-mujer.glb](models/people/ciclista-mujer.glb) | [MakeHuman system assets, MPFB 2](https://github.com/makehumancommunity/mpfb2), MakeHuman community (Data Collection AB, Joel Palmius, Jonas Hauquier), CC0 1.0 |
 | <img src="pictures/mensajero.jpg" width="150" alt=""> | Motorcycle courier | [mensajero.glb](models/people/mensajero.glb) | [MakeHuman system assets, MPFB 2](https://github.com/makehumancommunity/mpfb2), MakeHuman community (Data Collection AB, Joel Palmius, Jonas Hauquier), CC0 1.0 |
 | <img src="pictures/finquero.jpg" width="150" alt=""> | Smallholder | [finquero.glb](models/people/finquero.glb) | [MakeHuman system assets, MPFB 2](https://github.com/makehumancommunity/mpfb2), MakeHuman community (Data Collection AB, Joel Palmius, Jonas Hauquier), CC0 1.0 |
+
+### Our cabins
+
+| | | File | Whose |
+|---|---|---|---|
+| <img src="pictures/renault-4-cabin.jpg" width="150" alt=""> | Cabin for the Renault 4 | [renault-4-cabin.glb](ours/cabins/renault-4-cabin.glb) | Ours, [CC BY 4.0](LICENSE.md) |
+| <img src="pictures/beetle-cabin.jpg" width="150" alt=""> | Cabin for the Beetle | [beetle-cabin.glb](ours/cabins/beetle-cabin.glb) | Ours, [CC BY 4.0](LICENSE.md) |
+| <img src="pictures/formula-cabin.jpg" width="150" alt=""> | Cabin for the single-seater | [formula-cabin.glb](ours/cabins/formula-cabin.glb) | Ours, [CC BY 4.0](LICENSE.md) |
+| <img src="pictures/sprinter-cabin.jpg" width="150" alt=""> | Cabin for the Mercedes Sprinter | [sprinter-cabin.glb](ours/cabins/sprinter-cabin.glb) | Ours, [CC BY 4.0](LICENSE.md) |
+| <img src="pictures/npr-cabin.jpg" width="150" alt=""> | Cabin for the Isuzu NPR | [npr-cabin.glb](ours/cabins/npr-cabin.glb) | Ours, [CC BY 4.0](LICENSE.md) |
 
 ### Makers' marks
 

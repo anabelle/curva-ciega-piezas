@@ -28,4 +28,4 @@ uv run --python 3.13 --with bpy==5.3.1 --with pillow --with scipy --with numba -
 
 Recipes in `cast.py` and `campesino.py`; the clothes are cut and draped, so it takes a while.
 
-**Not here**, because they need the game or a key: what reads the street photos (widths, signs, poles), what lays trees and barriers along the road, what takes our own things out of the running game, and the script that wrote the rider with 16 bones.
+**Not here**, because they need the game or a key: what reads the street photos (widths, signs, poles), what lays trees and barriers along the road, what draws the dials in the running game, the makers of the cabins of the Sprinter and the NPR, and the script that wrote the rider with 16 bones.

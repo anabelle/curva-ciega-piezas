@@ -129,8 +129,16 @@ Each picture has the licence of the model it shows, and the same author.
 
 By the authors of Curva Ciega. Free to use, change and sell, with credit: [LICENSE.md](LICENSE.md). Art and texts CC BY 4.0, code MIT (LICENSES/MIT-Curva-Ciega.txt).
 
-
-
+- `ours/cabins/renault-4-cabin.glb`: Cabin for the Renault 4, by the authors of Curva Ciega. CC BY 4.0. How: shapes, dials and lettering made by us; its surfaces are eight scans from Poly Haven (Blue Metal Plate, Linoleum Brown, Rubber Tiles, Weathered PVC Tank, Brown Leather, Rough Linen, Leather White, Dirty Carpet), CC0 1.0. Made to be seen from the driver's seat. It fits its car at the same origin.
+- `ours/cabins/beetle-cabin.glb`: Cabin for the Beetle, by the authors of Curva Ciega. CC BY 4.0. How: shapes, dials and lettering made by us; its surfaces are eight scans from Poly Haven (Blue Metal Plate, Linoleum Brown, Rubber Tiles, Weathered PVC Tank, Brown Leather, Rough Linen, Leather White, Dirty Carpet), CC0 1.0. Made to be seen from the driver's seat. It fits its car at the same origin.
+- `ours/cabins/formula-cabin.glb`: Cabin for the single-seater, by the authors of Curva Ciega. CC BY 4.0. How: shapes, dials and lettering made by us; its surfaces are eight scans from Poly Haven (Blue Metal Plate, Linoleum Brown, Rubber Tiles, Weathered PVC Tank, Brown Leather, Rough Linen, Leather White, Dirty Carpet), CC0 1.0. Made to be seen from the driver's seat. It fits its car at the same origin.
+- `ours/cabins/sprinter-cabin.glb`: Cabin for the Mercedes Sprinter, by the authors of Curva Ciega. CC BY 4.0. How: shapes, dials and lettering made by us; its surfaces are eight scans from Poly Haven (Blue Metal Plate, Linoleum Brown, Rubber Tiles, Weathered PVC Tank, Brown Leather, Rough Linen, Leather White, Dirty Carpet), CC0 1.0. Made to be seen from the driver's seat. It fits models/cars/mercedes-sprinter.glb at the same origin.
+- `ours/cabins/npr-cabin.glb`: Cabin for the Isuzu NPR, by the authors of Curva Ciega. CC BY 4.0. How: shapes, dials and lettering made by us; its surfaces are eight scans from Poly Haven (Blue Metal Plate, Linoleum Brown, Rubber Tiles, Weathered PVC Tank, Brown Leather, Rough Linen, Leather White, Dirty Carpet), CC0 1.0. Made to be seen from the driver's seat. The lorry itself is not here.
+- `pictures/renault-4-cabin.jpg`: picture of our own model. CC BY 4.0.
+- `pictures/beetle-cabin.jpg`: picture of our own model. CC BY 4.0.
+- `pictures/formula-cabin.jpg`: picture of our own model. CC BY 4.0.
+- `pictures/sprinter-cabin.jpg`: picture of our own model. CC BY 4.0.
+- `pictures/npr-cabin.jpg`: picture of our own model. CC BY 4.0.
 - `ours/tools/route/build_choachi.py`: tool, see `ours/tools/README.md`. MIT.
 - `ours/tools/route/profile.py`: tool, see `ours/tools/README.md`. MIT.
 - `ours/tools/route/overture_buildings.py`: tool, see `ours/tools/README.md`. MIT.
@@ -190,6 +198,7 @@ By the authors of Curva Ciega. Free to use, change and sell, with credit: [LICEN
 - `ours/tools/car/maps/sprinter-kuwalol.json`: which finish each material of that car gets. MIT.
 - `ours/tools/car/maps/sti-iammoney45.json`: which finish each material of that car gets. MIT.
 - `ours/tools/car/maps/tucson-razor24.json`: which finish each material of that car gets. MIT.
+- `pictures/share.jpg`: the cabin of the Renault 4, for the preview of links. CC BY 4.0.
 - `ours/tools/README.md`: what each tool does. CC BY 4.0.
 - `index.html`: the page that shows the folder. MIT.
 - `page/main.js`: the page that shows the folder. MIT.
