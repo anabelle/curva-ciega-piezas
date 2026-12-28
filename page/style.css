@@ -8,6 +8,8 @@ h2{margin:44px 0 12px;font-size:21px}
 p{max-width:75ch;margin:8px 0}
 nav{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center;margin:14px 0}
 a{color:#0b5c8a}
+.go{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
+.go a{padding:9px 18px;border-radius:6px;background:#0b5c8a;color:#fff;font-weight:600;text-decoration:none}
 button{font:inherit;padding:3px 12px;border:1px solid var(--line);border-radius:6px;background:#fff;color:inherit;cursor:pointer}
 html[lang=es] [lang=en],html[lang=en] [lang=es]{display:none}
 .keys{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;font-size:14px;color:var(--soft);max-width:none}
