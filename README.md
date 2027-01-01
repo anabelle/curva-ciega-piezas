@@ -6,10 +6,11 @@
 
 ## Español
 
-Piezas de un juego de carros por la carretera de Bogotá a Choachí, para quien haga otro. El juego entero no está aquí.
+Piezas de un juego de carros por las carreteras de Bogotá a Choachí, a Patios, por la Circunvalar y hacia Tunja, para quien haga otro. El juego entero no está aquí.
 
 - `road/`: la carretera como datos, en JSON y GeoJSON.
-- `models/`: 36 modelos en GLB, de autores con nombre y licencia abierta.
+- `roads/`: tres vías más como datos, hechas igual: la subida a Patios, la Circunvalar y Bogotá - Tunja.
+- `models/`: 45 modelos en GLB, de autores con nombre y licencia abierta.
 - `ours/`: lo que hicimos nosotros: 5 cabinas para ver desde el puesto del conductor, y las herramientas con que hicimos todo esto. Úselo como quiera, con el crédito: [LICENSE.md](LICENSE.md).
 - `index.html`: una página donde se ve todo. Pide un servidor: `python3 -m http.server` en esta carpeta, y abrir `http://localhost:8000`.
 
@@ -35,6 +36,41 @@ Cada archivo dice en `fields` qué significa cada campo, y en `note` hasta dónd
 ![](pictures/road-near.jpg)
 
 ![](pictures/road-heights.jpg)
+
+### Otras vías
+
+Tres vías más del juego, cada una en su carpeta dentro de `roads/`, hechas como `road/`: cada archivo dice en `fields` qué significa cada columna y en `note` hasta dónde se puede confiar. Cada calzada va con su línea.
+
+| Vía | Archivo | Qué es | Cuántos | Licencia |
+|---|---|---|---|---|
+| Patios | [barriers.json](roads/patios/barriers.json) | Barreras: tramo, lado, tipo, distancia a la línea y altura | 57 | CC BY-SA 4.0 |
+| Patios | [houses.geojson](roads/patios/houses.geojson) | Casas del catastro de la ciudad: sólo la planta, hasta 200 m de la línea | 2454 | CC BY 4.0 |
+| Patios | [line.geojson](roads/patios/line.geojson) | La misma línea, en GeoJSON | 1 | ODbL 1.0 + CC BY 4.0 |
+| Patios | [line.json](roads/patios/line.json) | La línea amarilla de la subida, de la calle 85 hasta pasar el peaje, un punto cada 2 m | 3361 | ODbL 1.0 + CC BY 4.0 |
+| Patios | [poles.json](roads/patios/poles.json) | Postes de luz y lámparas: estación, lado y tipo | 276 | CC BY-SA 4.0 |
+| Patios | [signs.json](roads/patios/signs.json) | Señales: estación, lado, tipo, para quién y cómo se ubicó | 195 | CC BY-SA 4.0 |
+| Patios | [widths.json](roads/patios/widths.json) | A cada lado de la línea amarilla: la línea blanca y el borde del asfalto, cada 10 m | 673 | CC BY 4.0 |
+| Circunvalar | [barriers.json](roads/circunvalar/barriers.json) | Barreras: tramo, lado, tipo, distancia a la línea y altura | 153 | CC BY-SA 4.0 |
+| Circunvalar | [houses.geojson](roads/circunvalar/houses.geojson) | Casas del catastro de la ciudad: sólo la planta, hasta 200 m de la línea más cercana | 5244 | CC BY 4.0 |
+| Circunvalar | [line.geojson](roads/circunvalar/line.geojson) | Las mismas dos líneas, en GeoJSON | 2 | ODbL 1.0 + CC BY 4.0 |
+| Circunvalar | [line.json](roads/circunvalar/line.json) | Las dos líneas, un punto cada 2 m: `north`, la avenida desde la vía a Choachí hasta la calle 85; `back`, la vía alta, sólo para quien va al sur | 7567 | ODbL 1.0 + CC BY 4.0 |
+| Circunvalar | [poles.json](roads/circunvalar/poles.json) | Postes de luz, lámparas y semáforos: estación, lado y tipo | 692 | CC BY-SA 4.0 |
+| Circunvalar | [signs.json](roads/circunvalar/signs.json) | Señales: estación, lado, tipo, para quién y cómo se ubicó | 450 | CC BY-SA 4.0 |
+| Circunvalar | [widths.json](roads/circunvalar/widths.json) | A cada lado de la línea: el borde del asfalto y los dos bordes de la mediana, cada 10 m, y cuánto más abajo va la calzada contraria | 1514 | CC BY 4.0 |
+| Bogotá - Tunja | [barriers.json](roads/tunja/barriers.json) | Barreras: desde y hasta qué km, lado, tipo y altura | 56 | CC BY-SA 4.0 |
+| Bogotá - Tunja | [houses.geojson](roads/tunja/houses.geojson) | Casas de Overture Maps, en su sitio original, hasta 200 m de cualquiera de las dos calzadas | 2669 | ODbL 1.0 |
+| Bogotá - Tunja | [line.geojson](roads/tunja/line.geojson) | Las mismas dos calzadas, en GeoJSON | 2 | ODbL 1.0 + Copernicus DEM |
+| Bogotá - Tunja | [line.json](roads/tunja/line.json) | Las dos calzadas del km 19,55 al 36,25: la línea de OpenStreetMap tal cual, un punto cada 2 m, con su km | 16655 | ODbL 1.0 + Copernicus DEM |
+| Bogotá - Tunja | [poles.json](roads/tunja/poles.json) | Postes de luz y lámparas: km, lado y tipo | 562 | CC BY-SA 4.0 |
+| Bogotá - Tunja | [signs.json](roads/tunja/signs.json) | Señales: km, lado y tipo | 324 | CC BY-SA 4.0 |
+
+- **Subida a Patios** (`roads/patios/`, 6,72 km): de la calle 85 hasta pasar el peaje. La línea es la amarilla tal como está pintada, leída en las ortofotos de la ciudad de 2025; la del mapa abierto se apartaba hasta 11 m de ella. Alturas del lidar de la ciudad; donde no se creyó al lidar (una cuarta parte) se rellenaron con la altura de las cámaras de Mapillary, y por eso esa parte es CC BY-SA 4.0. Del km 6,69 al 6,72 las alturas vienen de un modelo abierto de terreno (GEDTM30): sólo sirven para un mapa. Lo que sigue hasta La Calera es un reconocimiento ligero y no está.
+- **La Circunvalar** (`roads/circunvalar/`, dos líneas): `north`, la calzada de la avenida desde la vía a Choachí hasta la calle 85 (11,54 km), y `back`, la vía alta, sólo para quien va al sur (3,59 km; sus kilómetros se cuentan mirando al norte, así que quien baja los recorre al revés). La línea es el trazado propio de la ciudad para cada calzada, puesto sobre la ortofoto. Alturas del lidar de la ciudad, rellenadas como en Patios (un quinto, CC BY-SA 4.0). Del km 6,23 al 11,54 de `north`, quien va al sur va por la otra calzada, al otro lado de la mediana: no tiene línea propia aquí, y `widths.json` dice cuánto más abajo va. Los edificios de la ciudad y la Séptima no están aquí: son de [El Circunvalódromo](https://github.com/drmalito93/el-circunvalodromo).
+- **Bogotá - Tunja** (`roads/tunja/`, del km 19,55 al 36,25, dos calzadas): la línea de OpenStreetMap tal cual, sin corregir sobre fotos: puede apartarse algunos metros del asfalto, sobre todo en los enlaces y en el peaje. Alturas de Copernicus DEM GLO-30, radar de satélite: la superficie con sus árboles y sus casas, sin revisar contra la vía. Señales, postes y barreras sólo por km y lado. Casas de Overture Maps en su sitio original. Ni anchos, ni carriles, ni árboles.
+
+**Qué pide la CC BY-SA**: lo que sale de fotos de Mapillary (señales, postes, barreras, y la parte de las alturas donde ayudaron las cámaras) es CC BY-SA 4.0. Si lo cambia y lo usa en público, comparta lo cambiado con la misma licencia y diga «Mapillary contributors, CC BY-SA 4.0».
+
+**Qué pide Copernicus**: si usa las alturas de Tunja, diga «produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved».
 
 ### Cargar un modelo en three.js
 
@@ -78,6 +114,15 @@ Metros, y hacia arriba, el frente mirando a +z, el suelo en 0. En los carros cad
 | <img src="pictures/mercedes-g500.jpg" width="150" alt=""> | Mercedes-Benz G 500 | [mercedes-g500.glb](models/cars/mercedes-g500.glb) | [Mercedes Benz G-class W263](https://sketchfab.com/3d-models/mercedes-benz-g-class-w263-1a2a52b16cad4e618af347461817895c), Lexyc16, CC BY 4.0 |
 | <img src="pictures/volvo-ex30.jpg" width="150" alt=""> | Volvo EX30 | [volvo-ex30.glb](models/cars/volvo-ex30.glb) | [Volvo EX30 - Free Low poly](https://sketchfab.com/3d-models/volvo-ex30-free-low-poly-5e87758ab84646629ada4f7516f70b95), LagzDesign, CC BY 4.0 |
 | <img src="pictures/formula.jpg" width="150" alt=""> | Fórmula | [formula.glb](models/cars/formula.glb)<br>[formula-light.glb](models/cars/formula-light.glb) | [( FREE ) Formula One LP-830 SDC](https://sketchfab.com/3d-models/free-formula-one-lp-830-sdc-aeebdfa53e294e0390f3c2e8bbfe31b6), Lambo_SC04, CC BY 4.0 |
+| <img src="pictures/mazda-323.jpg" width="150" alt=""> | Mazda 323 | [mazda-323.glb](models/cars/mazda-323.glb)<br>[mazda-323-light.glb](models/cars/mazda-323-light.glb) | [El Circunvalódromo](https://github.com/drmalito93/el-circunvalodromo), Dr Malito (@isJuanma), CC BY 4.0 |
+| <img src="pictures/renault-twingo.jpg" width="150" alt=""> | Renault Twingo | [renault-twingo.glb](models/cars/renault-twingo.glb)<br>[renault-twingo-light.glb](models/cars/renault-twingo-light.glb) | [El Circunvalódromo](https://github.com/drmalito93/el-circunvalodromo), Dr Malito (@isJuanma), CC BY 4.0 |
+| <img src="pictures/chevrolet-sprint.jpg" width="150" alt=""> | Chevrolet Sprint | [chevrolet-sprint.glb](models/cars/chevrolet-sprint.glb)<br>[chevrolet-sprint-light.glb](models/cars/chevrolet-sprint-light.glb) | [El Circunvalódromo](https://github.com/drmalito93/el-circunvalodromo), Dr Malito (@isJuanma), CC BY 4.0 |
+| <img src="pictures/lada-niva.jpg" width="150" alt=""> | Lada Niva | [lada-niva.glb](models/cars/lada-niva.glb) | [Lada Niva](https://sketchfab.com/3d-models/lada-niva-26ebf5872bce4ff4ad2baee41882d6b2), mckechniegreg6, CC BY 4.0 |
+| <img src="pictures/renault-18.jpg" width="150" alt=""> | Renault 18 | [renault-18.glb](models/cars/renault-18.glb)<br>[renault-18-light.glb](models/cars/renault-18-light.glb) | [El Circunvalódromo](https://github.com/drmalito93/el-circunvalodromo), Dr Malito (@isJuanma), CC BY 4.0 |
+| <img src="pictures/chevrolet-swift.jpg" width="150" alt=""> | Chevrolet Swift | [chevrolet-swift.glb](models/cars/chevrolet-swift.glb)<br>[chevrolet-swift-light.glb](models/cars/chevrolet-swift-light.glb) | [El Circunvalódromo](https://github.com/drmalito93/el-circunvalodromo), Dr Malito (@isJuanma), CC BY 4.0 |
+| <img src="pictures/chevrolet-corsa-active.jpg" width="150" alt=""> | Chevrolet Corsa Active | [chevrolet-corsa-active.glb](models/cars/chevrolet-corsa-active.glb)<br>[chevrolet-corsa-active-light.glb](models/cars/chevrolet-corsa-active-light.glb) | [El Circunvalódromo](https://github.com/drmalito93/el-circunvalodromo), Dr Malito (@isJuanma), CC BY 4.0 |
+| <img src="pictures/subaru-leone.jpg" width="150" alt=""> | Subaru Leone | [subaru-leone.glb](models/cars/subaru-leone.glb)<br>[subaru-leone-light.glb](models/cars/subaru-leone-light.glb) | [El Circunvalódromo](https://github.com/drmalito93/el-circunvalodromo), Dr Malito (@isJuanma), CC BY 4.0 |
+| <img src="pictures/chevrolet-captiva.jpg" width="150" alt=""> | Chevrolet Captiva | [chevrolet-captiva.glb](models/cars/chevrolet-captiva.glb)<br>[chevrolet-captiva-light.glb](models/cars/chevrolet-captiva-light.glb) | [El Circunvalódromo](https://github.com/drmalito93/el-circunvalodromo), Dr Malito (@isJuanma), after szymonpasterczyk, CC BY 4.0 |
 
 ### Cosas
 
@@ -128,6 +173,8 @@ Los nombres de los carros sólo dicen qué carro es. No tenemos relación con ni
 - Hyundai Tucson: la H inclinada, adelante y atrás.
 - Audi A3: los cuatro aros, adelante y atrás, y «A3» en la cola; la parrilla sigue donde estaban.
 - Cadillac Series 62: la V cromada, adelante y atrás.
+- Lada Niva: el rombo de la parrilla y la insignia del portón trasero.
+- Los ocho carros de El Circunvalódromo: insignias y nombres quitados, y placas en blanco.
 
 En estos queda una forma lisa, sin nada escrito:
 
@@ -140,10 +187,11 @@ En estos queda una forma lisa, sin nada escrito:
 
 ## English
 
-Parts of a driving game on the road from Bogotá to Choachí, for whoever makes another one. The whole game is not here.
+Parts of a driving game on the roads from Bogotá to Choachí, to Patios, along the Circunvalar and towards Tunja, for whoever makes another one. The whole game is not here.
 
 - `road/`: the road as data, in JSON and GeoJSON.
-- `models/`: 36 models in GLB, by named authors, under open licences.
+- `roads/`: three more roads as data, made the same way: the climb to Patios, the Circunvalar and Bogotá - Tunja.
+- `models/`: 45 models in GLB, by named authors, under open licences.
 - `ours/`: what we made: 5 cabins to be seen from the driver's seat, and the tools all this was made with. Use them as you like, with credit: [LICENSE.md](LICENSE.md).
 - `index.html`: a page that shows everything. It needs a server: `python3 -m http.server` in this folder, then open `http://localhost:8000`.
 
@@ -165,6 +213,41 @@ Parts of a driving game on the road from Bogotá to Choachí, for whoever makes 
 Each file says in `fields` what every field means, and in `note` how far it can be trusted. Coordinates in EPSG:4326 (degrees) and EPSG:9377 (Colombia's Origen Nacional, metres); in the houses the second are in `grid`. `station` is metres along the centre line from Bogotá, and joins one file to another: barriers, signs, poles and widths carry no coordinates, because they come from photos under another licence; their place is looked up in `line.json`.
 
 **What the ODbL asks**: say in your game "Road: © OpenStreetMap contributors, ODbL 1.0", and if you change or add to these data and use them in public, offer the changed data under the same licence; your game, its code and its art do not have to be open.
+
+### Other roads
+
+Three more roads of the game, each in its folder under `roads/`, made like `road/`: each file says in `fields` what every column means and in `note` how far it can be trusted. Each carriageway has its own line.
+
+| Road | File | What it is | How many | Licence |
+|---|---|---|---|---|
+| Patios | [barriers.json](roads/patios/barriers.json) | Barriers: stretch, side, kind, distance from the line and height | 57 | CC BY-SA 4.0 |
+| Patios | [houses.geojson](roads/patios/houses.geojson) | Houses of the city's cadastre: only the footprint, up to 200 m from the line | 2454 | CC BY 4.0 |
+| Patios | [line.geojson](roads/patios/line.geojson) | The same line, as GeoJSON | 1 | ODbL 1.0 + CC BY 4.0 |
+| Patios | [line.json](roads/patios/line.json) | The yellow line of the climb, from Calle 85 to past the toll, a point every 2 m | 3361 | ODbL 1.0 + CC BY 4.0 |
+| Patios | [poles.json](roads/patios/poles.json) | Power poles and street lights: station, side and kind | 276 | CC BY-SA 4.0 |
+| Patios | [signs.json](roads/patios/signs.json) | Signs: station, side, kind, who reads it and how it was placed | 195 | CC BY-SA 4.0 |
+| Patios | [widths.json](roads/patios/widths.json) | On each side of the yellow line: the white line and the edge of the asphalt, every 10 m | 673 | CC BY 4.0 |
+| Circunvalar | [barriers.json](roads/circunvalar/barriers.json) | Barriers: stretch, side, kind, distance from the line and height | 153 | CC BY-SA 4.0 |
+| Circunvalar | [houses.geojson](roads/circunvalar/houses.geojson) | Houses of the city's cadastre: only the footprint, up to 200 m from the nearer line | 5244 | CC BY 4.0 |
+| Circunvalar | [line.geojson](roads/circunvalar/line.geojson) | The same two lines, as GeoJSON | 2 | ODbL 1.0 + CC BY 4.0 |
+| Circunvalar | [line.json](roads/circunvalar/line.json) | The two lines, a point every 2 m: `north`, the avenue from the road to Choachí to Calle 85; `back`, the upper road, only for those going south | 7567 | ODbL 1.0 + CC BY 4.0 |
+| Circunvalar | [poles.json](roads/circunvalar/poles.json) | Power poles, street lights and traffic lights: station, side and kind | 692 | CC BY-SA 4.0 |
+| Circunvalar | [signs.json](roads/circunvalar/signs.json) | Signs: station, side, kind, who reads it and how it was placed | 450 | CC BY-SA 4.0 |
+| Circunvalar | [widths.json](roads/circunvalar/widths.json) | On each side of the line: the edge of the asphalt and both sides of the median, every 10 m, and how much lower the other carriageway lies | 1514 | CC BY 4.0 |
+| Bogotá - Tunja | [barriers.json](roads/tunja/barriers.json) | Barriers: from and to which km, side, kind and height | 56 | CC BY-SA 4.0 |
+| Bogotá - Tunja | [houses.geojson](roads/tunja/houses.geojson) | Houses of Overture Maps, in their original place, up to 200 m from either carriageway | 2669 | ODbL 1.0 |
+| Bogotá - Tunja | [line.geojson](roads/tunja/line.geojson) | The same two carriageways, as GeoJSON | 2 | ODbL 1.0 + Copernicus DEM |
+| Bogotá - Tunja | [line.json](roads/tunja/line.json) | The two carriageways from km 19.55 to 36.25: the line of OpenStreetMap as it is, a point every 2 m, with its km | 16655 | ODbL 1.0 + Copernicus DEM |
+| Bogotá - Tunja | [poles.json](roads/tunja/poles.json) | Power poles and street lights: km, side and kind | 562 | CC BY-SA 4.0 |
+| Bogotá - Tunja | [signs.json](roads/tunja/signs.json) | Signs: km, side and kind | 324 | CC BY-SA 4.0 |
+
+- **The climb to Patios** (`roads/patios/`, 6.72 km): from Calle 85 to past the toll. The line is the yellow one as it is painted, read on the orthophotos of the city of 2025; the open map's own line was up to 11 m off it. Heights from the city's lidar; where the lidar was not believed (a quarter) they were filled with the altitude of Mapillary's cameras, and that part is CC BY-SA 4.0. From km 6.69 to 6.72 the heights come from an open terrain model (GEDTM30): good only for a map. What follows to La Calera is a light survey and is not here.
+- **The Circunvalar** (`roads/circunvalar/`, two lines): `north`, the carriageway of the avenue from the road to Choachí to Calle 85 (11.54 km), and `back`, the upper road, only for those going south (3.59 km; its kilometres are counted looking north, so whoever goes down runs them backwards). The line is the city's own outline of each carriageway, laid on the orthophoto. Heights from the city's lidar, filled as on the climb to Patios (a fifth, CC BY-SA 4.0). From km 6.23 to 11.54 of `north` those going south drive the other carriageway, beyond the median: it has no line of its own here, and `widths.json` says how much lower it lies. The city's buildings and the Séptima are not here: they are in [El Circunvalódromo](https://github.com/drmalito93/el-circunvalodromo).
+- **Bogotá - Tunja** (`roads/tunja/`, km 19.55 to 36.25, two carriageways): the line of OpenStreetMap as it is, not corrected on photos: it may lie some metres off the asphalt, most at the links and at the toll. Heights from Copernicus DEM GLO-30, satellite radar: the surface with its trees and houses, not checked against the road. Signs, poles and barriers by km and side only. Houses of Overture Maps in their original place. No widths, no lanes, no trees.
+
+**What the CC BY-SA asks**: what comes from Mapillary's photos (signs, poles, barriers, and the part of the heights where the cameras helped) is CC BY-SA 4.0. If you change it and use it in public, share what you changed under the same licence and say "Mapillary contributors, CC BY-SA 4.0".
+
+**What Copernicus asks**: if you use the heights of the road to Tunja, say "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved".
 
 ### Loading a model in three.js
 
@@ -195,6 +278,15 @@ The ten lines are [above](#cargar-un-modelo-en-threejs). Metres, y up, the front
 | <img src="pictures/mercedes-g500.jpg" width="150" alt=""> | Mercedes-Benz G 500 | [mercedes-g500.glb](models/cars/mercedes-g500.glb) | [Mercedes Benz G-class W263](https://sketchfab.com/3d-models/mercedes-benz-g-class-w263-1a2a52b16cad4e618af347461817895c), Lexyc16, CC BY 4.0 |
 | <img src="pictures/volvo-ex30.jpg" width="150" alt=""> | Volvo EX30 | [volvo-ex30.glb](models/cars/volvo-ex30.glb) | [Volvo EX30 - Free Low poly](https://sketchfab.com/3d-models/volvo-ex30-free-low-poly-5e87758ab84646629ada4f7516f70b95), LagzDesign, CC BY 4.0 |
 | <img src="pictures/formula.jpg" width="150" alt=""> | Fórmula | [formula.glb](models/cars/formula.glb)<br>[formula-light.glb](models/cars/formula-light.glb) | [( FREE ) Formula One LP-830 SDC](https://sketchfab.com/3d-models/free-formula-one-lp-830-sdc-aeebdfa53e294e0390f3c2e8bbfe31b6), Lambo_SC04, CC BY 4.0 |
+| <img src="pictures/mazda-323.jpg" width="150" alt=""> | Mazda 323 | [mazda-323.glb](models/cars/mazda-323.glb)<br>[mazda-323-light.glb](models/cars/mazda-323-light.glb) | [El Circunvalódromo](https://github.com/drmalito93/el-circunvalodromo), Dr Malito (@isJuanma), CC BY 4.0 |
+| <img src="pictures/renault-twingo.jpg" width="150" alt=""> | Renault Twingo | [renault-twingo.glb](models/cars/renault-twingo.glb)<br>[renault-twingo-light.glb](models/cars/renault-twingo-light.glb) | [El Circunvalódromo](https://github.com/drmalito93/el-circunvalodromo), Dr Malito (@isJuanma), CC BY 4.0 |
+| <img src="pictures/chevrolet-sprint.jpg" width="150" alt=""> | Chevrolet Sprint | [chevrolet-sprint.glb](models/cars/chevrolet-sprint.glb)<br>[chevrolet-sprint-light.glb](models/cars/chevrolet-sprint-light.glb) | [El Circunvalódromo](https://github.com/drmalito93/el-circunvalodromo), Dr Malito (@isJuanma), CC BY 4.0 |
+| <img src="pictures/lada-niva.jpg" width="150" alt=""> | Lada Niva | [lada-niva.glb](models/cars/lada-niva.glb) | [Lada Niva](https://sketchfab.com/3d-models/lada-niva-26ebf5872bce4ff4ad2baee41882d6b2), mckechniegreg6, CC BY 4.0 |
+| <img src="pictures/renault-18.jpg" width="150" alt=""> | Renault 18 | [renault-18.glb](models/cars/renault-18.glb)<br>[renault-18-light.glb](models/cars/renault-18-light.glb) | [El Circunvalódromo](https://github.com/drmalito93/el-circunvalodromo), Dr Malito (@isJuanma), CC BY 4.0 |
+| <img src="pictures/chevrolet-swift.jpg" width="150" alt=""> | Chevrolet Swift | [chevrolet-swift.glb](models/cars/chevrolet-swift.glb)<br>[chevrolet-swift-light.glb](models/cars/chevrolet-swift-light.glb) | [El Circunvalódromo](https://github.com/drmalito93/el-circunvalodromo), Dr Malito (@isJuanma), CC BY 4.0 |
+| <img src="pictures/chevrolet-corsa-active.jpg" width="150" alt=""> | Chevrolet Corsa Active | [chevrolet-corsa-active.glb](models/cars/chevrolet-corsa-active.glb)<br>[chevrolet-corsa-active-light.glb](models/cars/chevrolet-corsa-active-light.glb) | [El Circunvalódromo](https://github.com/drmalito93/el-circunvalodromo), Dr Malito (@isJuanma), CC BY 4.0 |
+| <img src="pictures/subaru-leone.jpg" width="150" alt=""> | Subaru Leone | [subaru-leone.glb](models/cars/subaru-leone.glb)<br>[subaru-leone-light.glb](models/cars/subaru-leone-light.glb) | [El Circunvalódromo](https://github.com/drmalito93/el-circunvalodromo), Dr Malito (@isJuanma), CC BY 4.0 |
+| <img src="pictures/chevrolet-captiva.jpg" width="150" alt=""> | Chevrolet Captiva | [chevrolet-captiva.glb](models/cars/chevrolet-captiva.glb)<br>[chevrolet-captiva-light.glb](models/cars/chevrolet-captiva-light.glb) | [El Circunvalódromo](https://github.com/drmalito93/el-circunvalodromo), Dr Malito (@isJuanma), after szymonpasterczyk, CC BY 4.0 |
 
 ### Things
 
@@ -245,6 +337,8 @@ The names of the cars only say which car each one is. We have no link with any m
 - Hyundai Tucson: the slanted H, front and back.
 - Audi A3: the four rings, front and back, and "A3" on the tail; the grille goes on where they were.
 - Cadillac Series 62: the chrome V, front and back.
+- Lada Niva: the lozenge on the grille, and the badge on the tailgate.
+- The eight cars of El Circunvalódromo: badges and names taken off, number plates blank.
 
 These keep a plain shape with nothing on it:
 

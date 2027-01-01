@@ -2,6 +2,7 @@
 import * as THREE from 'three'
 import {camera,frame,load,makeScene} from './scene.js'
 import {road} from './road.js'
+import {roads} from './roads.js'
 
 const root=document.documentElement,button=document.querySelector('#language')
 const speak=l=>{root.lang=l;button.textContent=l==='es'?'English':'Español';document.title=l==='es'?'Curva Ciega: piezas para compartir':'Curva Ciega: parts to share'}
@@ -50,3 +51,4 @@ function draw(now){
 }
 requestAnimationFrame(draw)
 await road(document.querySelector('#map'),document.querySelector('#profile'),document.querySelectorAll('[data-layer]'))
+await roads(document.querySelector('#more-roads'),document.querySelector('#more-houses'))
