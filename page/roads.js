@@ -1,4 +1,5 @@
-// Three more roads from above, and their heights along them, read from the same files anybody would read: roads/<name>/line.json.
+// Three more roads from above, and their heights along them, read from the same files anybody would read: roads/<name>/line.json, and heights.json
+// beside it where the heights are a file of their own (the climb to Patios, the Circunvalar: the cameras helped to fill them, so they carry another licence).
 // A road is read when it comes in sight, once. The houses are read only when they are asked for. Nothing comes from outside this folder.
 const ROADS=[
   {name:'patios',es:'Subida a Patios',en:'The climb to Patios',step:1},
@@ -26,7 +27,15 @@ export async function roads(box,houses){
   async function homes(v){if(v.homes||!wantHouses)return;v.homes=(await get(v.name+'/houses.geojson')).features.map(f=>f.geometry.coordinates[0].map(([a,b])=>[x(a),z(b)]))}
   async function read(v){
     const o=await get(v.name+'/line.json'),c=Object.fromEntries(o.columns.map((k,i)=>[k,i])),multi='line'in c,byName=new Map(),km='km'in c?r=>r[c.km]:r=>r[c.station]/1000
-    for(const r of o.rows){const name=multi?r[c.line]:'';if(!byName.has(name))byName.set(name,[]);byName.get(name).push([x(r[c.longitude]),z(r[c.latitude]),r[c.height],km(r)])}
+    // The height of a row: in the line file itself, or in heights.json, which has the same rows by line and station and no place of its own.
+    const key=r=>(multi?r[c.line]+'|':'')+r[c.station]
+    let height=r=>r[c.height]
+    if(!('height'in c)){
+      const h=await get(v.name+'/heights.json'),d=Object.fromEntries(h.columns.map((k,i)=>[k,i])),at=new Map(h.rows.map(r=>[((('line'in d)?r[d.line]+'|':'')+r[d.station]),r[d.height]]))
+      if(at.size!==o.rows.length||o.rows.some(r=>!at.has(key(r))))console.error(v.name,'heights.json does not match line.json row for row')
+      height=r=>at.get(key(r))
+    }
+    for(const r of o.rows){const name=multi?r[c.line]:'';if(!byName.has(name))byName.set(name,[]);byName.get(name).push([x(r[c.longitude]),z(r[c.latitude]),height(r),km(r)])}
     v.lines=[...byName].map(([name,points])=>({name,points}))
     // What there is of it, in numbers only: they read the same in both languages.
     for(const [i,l] of v.lines.entries()){
