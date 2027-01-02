@@ -125,7 +125,7 @@ Metros, y hacia arriba, el frente mirando a +z, el suelo en 0. En los carros cad
 | <img src="pictures/chevrolet-corsa-active.jpg" width="150" alt=""> | Chevrolet Corsa Active | [chevrolet-corsa-active.glb](models/cars/chevrolet-corsa-active.glb)<br>[chevrolet-corsa-active-light.glb](models/cars/chevrolet-corsa-active-light.glb) | [El Circunvalódromo](https://github.com/drmalito93/el-circunvalodromo), Dr Malito (@isJuanma), CC BY 4.0 |
 | <img src="pictures/subaru-leone.jpg" width="150" alt=""> | Subaru Leone | [subaru-leone.glb](models/cars/subaru-leone.glb)<br>[subaru-leone-light.glb](models/cars/subaru-leone-light.glb) | [El Circunvalódromo](https://github.com/drmalito93/el-circunvalodromo), Dr Malito (@isJuanma), CC BY 4.0 |
 | <img src="pictures/chevrolet-captiva.jpg" width="150" alt=""> | Chevrolet Captiva | [chevrolet-captiva.glb](models/cars/chevrolet-captiva.glb)<br>[chevrolet-captiva-light.glb](models/cars/chevrolet-captiva-light.glb) | [El Circunvalódromo](https://github.com/drmalito93/el-circunvalodromo), Dr Malito (@isJuanma), after szymonpasterczyk, CC BY 4.0 |
-| <img src="pictures/buseta-clasica.jpg" width="150" alt=""> | Buseta clásica de Bogotá | [buseta-clasica.glb](models/cars/buseta-clasica.glb) | [El Circunvalódromo](https://github.com/drmalito93/el-circunvalodromo), Dr Malito (@isJuanma), CC BY 4.0 |
+| <img src="pictures/buseta-clasica.jpg" width="150" alt=""> | Buseta clásica de Bogotá | [buseta-clasica.glb](models/cars/buseta-clasica.glb)<br>[buseta-clasica-light.glb](models/cars/buseta-clasica-light.glb) | [El Circunvalódromo](https://github.com/drmalito93/el-circunvalodromo), Dr Malito (@isJuanma), CC BY 4.0 |
 
 ### Cosas
 
@@ -300,7 +300,7 @@ The ten lines are [above](#cargar-un-modelo-en-threejs). Metres, y up, the front
 | <img src="pictures/chevrolet-corsa-active.jpg" width="150" alt=""> | Chevrolet Corsa Active | [chevrolet-corsa-active.glb](models/cars/chevrolet-corsa-active.glb)<br>[chevrolet-corsa-active-light.glb](models/cars/chevrolet-corsa-active-light.glb) | [El Circunvalódromo](https://github.com/drmalito93/el-circunvalodromo), Dr Malito (@isJuanma), CC BY 4.0 |
 | <img src="pictures/subaru-leone.jpg" width="150" alt=""> | Subaru Leone | [subaru-leone.glb](models/cars/subaru-leone.glb)<br>[subaru-leone-light.glb](models/cars/subaru-leone-light.glb) | [El Circunvalódromo](https://github.com/drmalito93/el-circunvalodromo), Dr Malito (@isJuanma), CC BY 4.0 |
 | <img src="pictures/chevrolet-captiva.jpg" width="150" alt=""> | Chevrolet Captiva | [chevrolet-captiva.glb](models/cars/chevrolet-captiva.glb)<br>[chevrolet-captiva-light.glb](models/cars/chevrolet-captiva-light.glb) | [El Circunvalódromo](https://github.com/drmalito93/el-circunvalodromo), Dr Malito (@isJuanma), after szymonpasterczyk, CC BY 4.0 |
-| <img src="pictures/buseta-clasica.jpg" width="150" alt=""> | Classic buseta of Bogotá | [buseta-clasica.glb](models/cars/buseta-clasica.glb) | [El Circunvalódromo](https://github.com/drmalito93/el-circunvalodromo), Dr Malito (@isJuanma), CC BY 4.0 |
+| <img src="pictures/buseta-clasica.jpg" width="150" alt=""> | Classic buseta of Bogotá | [buseta-clasica.glb](models/cars/buseta-clasica.glb)<br>[buseta-clasica-light.glb](models/cars/buseta-clasica-light.glb) | [El Circunvalódromo](https://github.com/drmalito93/el-circunvalodromo), Dr Malito (@isJuanma), CC BY 4.0 |
 
 ### Things
 
