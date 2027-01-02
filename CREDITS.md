@@ -90,6 +90,7 @@ The heights of the climb to Patios and of the Circunvalar are in `heights.json`,
 - `models/cars/subaru-leone-light.glb`: "Subaru Leone" by [Dr Malito (@isJuanma)](https://github.com/drmalito93), https://github.com/drmalito93/el-circunvalodromo. CC BY 4.0. Changes: its materials turned into named finishes; badges and names taken off; blank number plates; 4.28 m long; wheels made parts of their own; the light version.
 - `models/cars/chevrolet-captiva.glb`: "Chevrolet Captiva" by [Dr Malito (@isJuanma)](https://github.com/drmalito93), https://github.com/drmalito93/el-circunvalodromo, after "Opel Antara 2006-2017" by [szymonpasterczyk](https://sketchfab.com/szymonpasterczyk), https://sketchfab.com/3d-models/8c8162c11a364f95bf3adb0ee96fe5f2 (also CC BY 4.0). CC BY 4.0. Changes: its materials turned into named finishes; badges and names taken off; blank number plates; 4.58 m long; wheels made parts of their own.
 - `models/cars/chevrolet-captiva-light.glb`: "Chevrolet Captiva" by [Dr Malito (@isJuanma)](https://github.com/drmalito93), https://github.com/drmalito93/el-circunvalodromo, after "Opel Antara 2006-2017" by [szymonpasterczyk](https://sketchfab.com/szymonpasterczyk), https://sketchfab.com/3d-models/8c8162c11a364f95bf3adb0ee96fe5f2 (also CC BY 4.0). CC BY 4.0. Changes: its materials turned into named finishes; badges and names taken off; blank number plates; 4.58 m long; wheels made parts of their own; the light version.
+- `models/cars/buseta-clasica.glb`: "Classic buseta of Bogotá" by [Dr Malito (@isJuanma)](https://github.com/drmalito93), https://github.com/drmalito93/el-circunvalodromo. CC BY 4.0. Changes: its materials turned into named finishes; badge taken off; blank number plates; painted bands and an invented company name of ours; 7.02 m long; wheels made parts of their own.
 - `models/things/road-bike.glb`: "Road Bike" by [tanity](https://sketchfab.com/tanity), https://sketchfab.com/3d-models/road-bike-cb03b0657fbc4693b59194124ba713db. CC BY 4.0. Changes: fewer triangles, material colours at the corners; wheels and cranks are parts that turn.
 - `models/things/motorcycle-akt.glb`: "AKT TT DS 200" by [EmanuelRestrepoVelez](https://sketchfab.com/EmanuelRestrepoVelez), https://sketchfab.com/3d-models/e9c1ff9a40494ea59c2263fd3d6ea477. CC BY 4.0. Changes: fewer triangles, luggage taken off, paint is a material of its own; wheels are parts that turn.
 - `models/things/motorcycle-pulsar.glb`: "Pulsar 135 LS" by [EmanuelRestrepoVelez](https://sketchfab.com/EmanuelRestrepoVelez), https://sketchfab.com/3d-models/accbf2048c9344718791588b70d2ebf8. CC BY 4.0. Changes: fewer triangles, paint is a material of its own; wheels are parts that turn.
@@ -162,6 +163,7 @@ Each picture has the licence of the model it shows, and the same author.
 - `pictures/chevrolet-corsa-active.jpg`: picture of "Chevrolet Corsa Active" by Dr Malito (@isJuanma). CC BY 4.0. Taken by us.
 - `pictures/subaru-leone.jpg`: picture of "Subaru Leone" by Dr Malito (@isJuanma). CC BY 4.0. Taken by us.
 - `pictures/chevrolet-captiva.jpg`: picture of "Chevrolet Captiva" by Dr Malito (@isJuanma), after "Opel Antara 2006-2017" by szymonpasterczyk. CC BY 4.0. Taken by us.
+- `pictures/buseta-clasica.jpg`: picture of "Classic buseta of Bogotá" by Dr Malito (@isJuanma). CC BY 4.0. Taken by us.
 
 ### Code and texts by others
 
@@ -224,6 +226,7 @@ By the authors of Curva Ciega. Free to use, change and sell, with credit: [LICEN
 - `ours/tools/people/cloth.py`: tool, see `ours/tools/README.md`. MIT.
 - `ours/tools/people/finish.py`: tool, see `ours/tools/README.md`. MIT.
 - `ours/tools/people/garments.py`: tool, see `ours/tools/README.md`. MIT.
+- `ours/tools/people/hems.py`: tool, see `ours/tools/README.md`. MIT.
 - `ours/tools/people/human.py`: tool, see `ours/tools/README.md`. MIT.
 - `ours/tools/people/pack.py`: tool, see `ours/tools/README.md`. MIT.
 - `ours/tools/people/paint.py`: tool, see `ours/tools/README.md`. MIT.

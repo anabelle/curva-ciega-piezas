@@ -10,7 +10,7 @@ Piezas de un juego de carros por las carreteras de Bogotá a Choachí, a Patios,
 
 - `road/`: la carretera como datos, en JSON y GeoJSON.
 - `roads/`: tres vías más como datos, hechas igual: la subida a Patios, la Circunvalar y Bogotá - Tunja.
-- `models/`: 45 modelos en GLB, de autores con nombre y licencia abierta.
+- `models/`: 46 modelos en GLB, de autores con nombre y licencia abierta.
 - `ours/`: lo que hicimos nosotros: un carro entero, el Land Cruiser 78 «La Monjita», 5 cabinas para ver desde el puesto del conductor, y las herramientas con que hicimos todo esto. Úselo como quiera, con el crédito: [LICENSE.md](LICENSE.md).
 - `index.html`: una página donde se ve todo. Pide un servidor: `python3 -m http.server` en esta carpeta, y abrir `http://localhost:8000`.
 
@@ -125,6 +125,7 @@ Metros, y hacia arriba, el frente mirando a +z, el suelo en 0. En los carros cad
 | <img src="pictures/chevrolet-corsa-active.jpg" width="150" alt=""> | Chevrolet Corsa Active | [chevrolet-corsa-active.glb](models/cars/chevrolet-corsa-active.glb)<br>[chevrolet-corsa-active-light.glb](models/cars/chevrolet-corsa-active-light.glb) | [El Circunvalódromo](https://github.com/drmalito93/el-circunvalodromo), Dr Malito (@isJuanma), CC BY 4.0 |
 | <img src="pictures/subaru-leone.jpg" width="150" alt=""> | Subaru Leone | [subaru-leone.glb](models/cars/subaru-leone.glb)<br>[subaru-leone-light.glb](models/cars/subaru-leone-light.glb) | [El Circunvalódromo](https://github.com/drmalito93/el-circunvalodromo), Dr Malito (@isJuanma), CC BY 4.0 |
 | <img src="pictures/chevrolet-captiva.jpg" width="150" alt=""> | Chevrolet Captiva | [chevrolet-captiva.glb](models/cars/chevrolet-captiva.glb)<br>[chevrolet-captiva-light.glb](models/cars/chevrolet-captiva-light.glb) | [El Circunvalódromo](https://github.com/drmalito93/el-circunvalodromo), Dr Malito (@isJuanma), after szymonpasterczyk, CC BY 4.0 |
+| <img src="pictures/buseta-clasica.jpg" width="150" alt=""> | Buseta clásica de Bogotá | [buseta-clasica.glb](models/cars/buseta-clasica.glb) | [El Circunvalódromo](https://github.com/drmalito93/el-circunvalodromo), Dr Malito (@isJuanma), CC BY 4.0 |
 
 ### Cosas
 
@@ -184,7 +185,7 @@ Los nombres de los carros sólo dicen qué carro es. No tenemos relación con ni
 - Audi A3: los cuatro aros, adelante y atrás, y «A3» en la cola; la parrilla sigue donde estaban.
 - Cadillac Series 62: la V cromada, adelante y atrás.
 - Lada Niva: el rombo de la parrilla y la insignia del portón trasero.
-- Los ocho carros de El Circunvalódromo: insignias y nombres quitados, y placas en blanco.
+- Los ocho carros y la buseta clásica de El Circunvalódromo: insignias y nombres quitados, y placas en blanco. «Flota Ruana», en la buseta, es un nombre inventado.
 
 En estos queda una forma lisa, sin nada escrito:
 
@@ -201,7 +202,7 @@ Parts of a driving game on the roads from Bogotá to Choachí, to Patios, along 
 
 - `road/`: the road as data, in JSON and GeoJSON.
 - `roads/`: three more roads as data, made the same way: the climb to Patios, the Circunvalar and Bogotá - Tunja.
-- `models/`: 45 models in GLB, by named authors, under open licences.
+- `models/`: 46 models in GLB, by named authors, under open licences.
 - `ours/`: what we made: a whole car, the Land Cruiser 78 "La Monjita", 5 cabins to be seen from the driver's seat, and the tools all this was made with. Use them as you like, with credit: [LICENSE.md](LICENSE.md).
 - `index.html`: a page that shows everything. It needs a server: `python3 -m http.server` in this folder, then open `http://localhost:8000`.
 
@@ -299,6 +300,7 @@ The ten lines are [above](#cargar-un-modelo-en-threejs). Metres, y up, the front
 | <img src="pictures/chevrolet-corsa-active.jpg" width="150" alt=""> | Chevrolet Corsa Active | [chevrolet-corsa-active.glb](models/cars/chevrolet-corsa-active.glb)<br>[chevrolet-corsa-active-light.glb](models/cars/chevrolet-corsa-active-light.glb) | [El Circunvalódromo](https://github.com/drmalito93/el-circunvalodromo), Dr Malito (@isJuanma), CC BY 4.0 |
 | <img src="pictures/subaru-leone.jpg" width="150" alt=""> | Subaru Leone | [subaru-leone.glb](models/cars/subaru-leone.glb)<br>[subaru-leone-light.glb](models/cars/subaru-leone-light.glb) | [El Circunvalódromo](https://github.com/drmalito93/el-circunvalodromo), Dr Malito (@isJuanma), CC BY 4.0 |
 | <img src="pictures/chevrolet-captiva.jpg" width="150" alt=""> | Chevrolet Captiva | [chevrolet-captiva.glb](models/cars/chevrolet-captiva.glb)<br>[chevrolet-captiva-light.glb](models/cars/chevrolet-captiva-light.glb) | [El Circunvalódromo](https://github.com/drmalito93/el-circunvalodromo), Dr Malito (@isJuanma), after szymonpasterczyk, CC BY 4.0 |
+| <img src="pictures/buseta-clasica.jpg" width="150" alt=""> | Classic buseta of Bogotá | [buseta-clasica.glb](models/cars/buseta-clasica.glb) | [El Circunvalódromo](https://github.com/drmalito93/el-circunvalodromo), Dr Malito (@isJuanma), CC BY 4.0 |
 
 ### Things
 
@@ -358,7 +360,7 @@ The names of the cars only say which car each one is. We have no link with any m
 - Audi A3: the four rings, front and back, and "A3" on the tail; the grille goes on where they were.
 - Cadillac Series 62: the chrome V, front and back.
 - Lada Niva: the lozenge on the grille, and the badge on the tailgate.
-- The eight cars of El Circunvalódromo: badges and names taken off, number plates blank.
+- The eight cars and the classic buseta of El Circunvalódromo: badges and names taken off, number plates blank. "Flota Ruana", on the buseta, is an invented name.
 
 These keep a plain shape with nothing on it:
 

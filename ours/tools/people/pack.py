@@ -3,12 +3,13 @@
 import json, os, sys
 import numpy as np
 from PIL import Image
+from hems import fit_hem
 OUT = os.environ.get('PEOPLE_OUT', 'temp/people/out'); TO = sys.argv[1] if len(sys.argv) > 1 else 'public/models'
 ORDER = ['campesino', 'senora', 'muchacho', 'paletero', 'policia', 'conductor', 'vendedora', 'ciclista', 'ciclista-mujer', 'mensajero', 'finquero']
 COLS, ROWS = 4, 3
 def cell(i): return i % COLS, i // COLS
 def person(name, i, drop=False):
-    b = open(f'{OUT}/{name}/{name}.person', 'rb').read(); n = int(np.frombuffer(b, '<u4', 2)[1]); head = json.loads(b[8:8 + n]); data = b[8 + n:]; blob = b''; x, y = cell(i)
+    b = open(f'{OUT}/{name}/{name}.person', 'rb').read(); n = int(np.frombuffer(b, '<u4', 2)[1]); head = json.loads(b[8:8 + n]); data = fit_hem(head, b[8 + n:]); blob = b''; x, y = cell(i)
     size = dict(pos=8, uv=4, bone=4, weight=4); levels = []
     for l in head['levels'][1 if drop else 0:]:
         new = dict(n=l['n'], tris=l['tris'])
