@@ -11,7 +11,7 @@ Piezas de un juego de carros por las carreteras de Bogotá a Choachí, a Patios,
 - `road/`: la carretera como datos, en JSON y GeoJSON.
 - `roads/`: tres vías más como datos, hechas igual: la subida a Patios, la Circunvalar y Bogotá - Tunja.
 - `models/`: 45 modelos en GLB, de autores con nombre y licencia abierta.
-- `ours/`: lo que hicimos nosotros: 5 cabinas para ver desde el puesto del conductor, y las herramientas con que hicimos todo esto. Úselo como quiera, con el crédito: [LICENSE.md](LICENSE.md).
+- `ours/`: lo que hicimos nosotros: un carro entero, el Land Cruiser 78 «La Monjita», 5 cabinas para ver desde el puesto del conductor, y las herramientas con que hicimos todo esto. Úselo como quiera, con el crédito: [LICENSE.md](LICENSE.md).
 - `index.html`: una página donde se ve todo. Pide un servidor: `python3 -m http.server` en esta carpeta, y abrir `http://localhost:8000`.
 
 ### La carretera
@@ -153,6 +153,14 @@ Metros, y hacia arriba, el frente mirando a +z, el suelo en 0. En los carros cad
 | <img src="pictures/mensajero.jpg" width="150" alt=""> | Mensajero en moto | [mensajero.glb](models/people/mensajero.glb) | [MakeHuman system assets, MPFB 2](https://github.com/makehumancommunity/mpfb2), MakeHuman community (Data Collection AB, Joel Palmius, Jonas Hauquier), CC0 1.0 |
 | <img src="pictures/finquero.jpg" width="150" alt=""> | Finquero | [finquero.glb](models/people/finquero.glb) | [MakeHuman system assets, MPFB 2](https://github.com/makehumancommunity/mpfb2), MakeHuman community (Data Collection AB, Joel Palmius, Jonas Hauquier), CC0 1.0 |
 
+### Nuestro carro
+
+| | | Archivo | De quién |
+|---|---|---|---|
+| <img src="pictures/land-cruiser-78.jpg" width="150" alt=""> | Land Cruiser 78, «La Monjita» | [land-cruiser-78.glb](ours/cars/land-cruiser-78.glb)<br>[land-cruiser-78-light.glb](ours/cars/land-cruiser-78-light.glb) | Nuestro, [CC BY 4.0](LICENSE.md) |
+
+Hecho entero por código, con medidas publicadas. 5,20 m con el repuesto; 89.691 triángulos, y 37.416 la versión liviana. Los vidrios son transparentes y se ve la cabina por dentro; el labrado de las llantas es una textura. Sin insignias, y con las placas en blanco.
+
 ### Nuestras cabinas
 
 | | | Archivo | De quién |
@@ -194,7 +202,7 @@ Parts of a driving game on the roads from Bogotá to Choachí, to Patios, along 
 - `road/`: the road as data, in JSON and GeoJSON.
 - `roads/`: three more roads as data, made the same way: the climb to Patios, the Circunvalar and Bogotá - Tunja.
 - `models/`: 45 models in GLB, by named authors, under open licences.
-- `ours/`: what we made: 5 cabins to be seen from the driver's seat, and the tools all this was made with. Use them as you like, with credit: [LICENSE.md](LICENSE.md).
+- `ours/`: what we made: a whole car, the Land Cruiser 78 "La Monjita", 5 cabins to be seen from the driver's seat, and the tools all this was made with. Use them as you like, with credit: [LICENSE.md](LICENSE.md).
 - `index.html`: a page that shows everything. It needs a server: `python3 -m http.server` in this folder, then open `http://localhost:8000`.
 
 ### The road
@@ -318,6 +326,14 @@ The ten lines are [above](#cargar-un-modelo-en-threejs). Metres, y up, the front
 | <img src="pictures/ciclista-mujer.jpg" width="150" alt=""> | Cyclist (woman) | [ciclista-mujer.glb](models/people/ciclista-mujer.glb) | [MakeHuman system assets, MPFB 2](https://github.com/makehumancommunity/mpfb2), MakeHuman community (Data Collection AB, Joel Palmius, Jonas Hauquier), CC0 1.0 |
 | <img src="pictures/mensajero.jpg" width="150" alt=""> | Motorcycle courier | [mensajero.glb](models/people/mensajero.glb) | [MakeHuman system assets, MPFB 2](https://github.com/makehumancommunity/mpfb2), MakeHuman community (Data Collection AB, Joel Palmius, Jonas Hauquier), CC0 1.0 |
 | <img src="pictures/finquero.jpg" width="150" alt=""> | Smallholder | [finquero.glb](models/people/finquero.glb) | [MakeHuman system assets, MPFB 2](https://github.com/makehumancommunity/mpfb2), MakeHuman community (Data Collection AB, Joel Palmius, Jonas Hauquier), CC0 1.0 |
+
+### Our car
+
+| | | File | Whose |
+|---|---|---|---|
+| <img src="pictures/land-cruiser-78.jpg" width="150" alt=""> | Land Cruiser 78, "La Monjita" | [land-cruiser-78.glb](ours/cars/land-cruiser-78.glb)<br>[land-cruiser-78-light.glb](ours/cars/land-cruiser-78-light.glb) | Ours, [CC BY 4.0](LICENSE.md) |
+
+Made entirely by code, from published measurements. 5.20 m with its spare wheel; 89,691 triangles, and 37,416 in the light version. The windows are clear and the cabin shows through them; the tread of the tyres is a texture. No badges, and blank number plates.
 
 ### Our cabins
 
